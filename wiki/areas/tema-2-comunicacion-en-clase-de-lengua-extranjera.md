@@ -1,109 +1,109 @@
 ---
-tags: [comunicación, clase, verbal, no-verbal, CLT, TPR]
+tags: [communication, classroom, verbal, non-verbal, CLT, TPR]
 sources: [TOPIC 2revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Tema 2 — La comunicación en la clase de lengua extranjera: comunicación verbal y no verbal. Estrategias extralingüísticas: reacciones no verbales a mensajes en diferentes contextos.
+# Topic 2 — Communication in the Foreign Language Classroom: Verbal and Non-Verbal Communication. Extralinguistic Strategies: Non-Verbal Reactions to Messages in Different Contexts.
 
-**Legislación clave:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
-**Conceptos clave:** [[competencia-comunicativa]], [[CLT]], [[TPR]], [[comunicación-no-verbal]]
+**Key legislation:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
+**Key concepts:** [[communicative-competence]], [[CLT]], [[TPR]], [[non-verbal-communication]]
 
-## Síntesis
+## Summary
 
-1. La comunicación incluye tanto elementos verbales como no verbales; la semiótica estudia todas las manifestaciones comunicativas.
-2. Los tipos de comunicación son: auditivo-vocal, visual, táctil, olfativo y gustativo.
-3. Para que una actividad sea comunicativa (Harmer): el hablante debe querer comunicar algo con un propósito y el oyente debe querer escuchar.
-4. El **Communicative Language Teaching (CLT)** surge en los 70 como rechazo a la enseñanza centrada en gramática. Se basa en 3 principios: comunicación real, tarea significativa y lenguaje significativo.
-5. **Wilkins** propuso organizar el currículo en nociones (conceptos) y categorías (actos de habla), base del Threshold Level (Van Ek y Alexander).
-6. En el CLT el profesor es facilitador; la enseñanza es centrada en el alumno; las actividades son funcionales comunicativas o de interacción social.
-7. El **Total Physical Response (TPR)** de Asher coordina habla y acción; la comprensión precede a la producción; se minimiza el estrés.
-8. Los dispositivos paralingüísticos (gestos, expresión facial) son culturalmente condicionados y esenciales para la comunicación efectiva.
+1. Communication includes both verbal and non-verbal elements; semiotics studies all communicative manifestations.
+2. Types of communication are: auditory-vocal, visual, tactile, olfactory and gustatory.
+3. For an activity to be communicative (Harmer): the speaker must want to communicate something with a purpose and the listener must want to listen.
+4. **Communicative Language Teaching (CLT)** emerged in the 1970s as a rejection of grammar-centred teaching. It is based on 3 principles: real communication, meaningful task and meaningful language.
+5. **Wilkins** proposed organising the curriculum into notions (concepts) and categories (speech acts), the basis for the Threshold Level (Van Ek and Alexander).
+6. In CLT the teacher is a facilitator; teaching is learner-centred; activities are functional communicative or social interaction activities.
+7. **Total Physical Response (TPR)** by Asher coordinates speech and action; comprehension precedes production; stress is minimised.
+8. Paralinguistic devices (gestures, facial expressions) are culturally conditioned and essential for effective communication.
 
-## Desarrollo
+## Development
 
-### 2. Teoría de la comunicación
+### 2. Communication Theory
 
-(Ver [[tema-1-la-lengua-como-comunicacion]] para desarrollo completo de modelos y factores.)
+(See [[tema-1-la-lengua-como-comunicacion]] for full development of models and factors.)
 
-**Tipos de comunicación (semiótica):**
-- **Auditivo-vocal:** habla, reflejos fisiológicos, calidad de voz
-- **Visual:** escritura, lengua de signos, kinésica (gestos)
-- **Táctil:** Braille, códigos secretos, proxémica
-- **Olfativo y gustativo**
+**Types of communication (semiotics):**
+- **Auditory-vocal:** speech, physiological reflexes, voice quality
+- **Visual:** writing, sign language, kinesics (gestures)
+- **Tactile:** Braille, secret codes, proxemics
+- **Olfactory and gustatory**
 
-**Naturaleza de la comunicación (Harmer):**
-- El **hablante** quiere hablar, tiene un propósito comunicativo y selecciona el lenguaje más apropiado
-- El **oyente** quiere escuchar, le interesa el propósito y procesa variedad de lenguaje
-- Estos factores no se tenían en cuenta hasta el **enfoque comunicativo**
+**Nature of communication (Harmer):**
+- The **speaker** wants to speak, has a communicative purpose and selects the most appropriate language
+- The **listener** wants to listen, is interested in the purpose and processes a variety of language
+- These factors were not taken into account until the **communicative approach**
 
-### 3. Comunicación verbal — CLT
+### 3. Verbal Communication — CLT
 
-**Antecedentes:**
-- Años 70: rechazo a métodos centrados en gramática
-- **Wilkins:** el lenguaje se organiza en **nociones** (conceptos/significados) y **categorías** (actos de habla: pedir, ofrecer, negar)
-- **Van Ek y Alexander:** elaboraron el **Threshold Level Specification** para el Consejo de Europa → dividir el aprendizaje en unidades menores, basar el currículo en necesidades del alumno
+**Background:**
+- 1970s: rejection of grammar-centred methods
+- **Wilkins:** language is organised into **notions** (concepts/meanings) and **categories** (speech acts: requesting, offering, refusing)
+- **Van Ek and Alexander:** developed the **Threshold Level Specification** for the Council of Europe → breaking learning into smaller units, basing the curriculum on learner needs
 
-**3 principios del CLT:**
-1. **Principio de comunicación:** actividades con comunicación real promueven el aprendizaje
-2. **Principio de tarea:** actividades con tareas significativas promueven el aprendizaje
-3. **Principio de significatividad:** el lenguaje significativo para el alumno apoya el aprendizaje
+**3 principles of CLT:**
+1. **Communication principle:** activities involving real communication promote learning
+2. **Task principle:** activities involving meaningful tasks promote learning
+3. **Meaningfulness principle:** language that is meaningful to the learner supports learning
 
-**Actividades:**
-- **Funcionales comunicativas:** rutinas, funciones cotidianas, secuencias de eventos, resolución de problemas
-- **De interacción social:** role-plays, debates, discusiones
-- Características: deseo genuino de comunicar, contenido sobre forma, variedad lingüística, sin intervención del profesor, sin control estricto de materiales
+**Activities:**
+- **Functional communicative:** routines, everyday functions, sequences of events, problem-solving
+- **Social interaction:** role-plays, debates, discussions
+- Features: genuine desire to communicate, content over form, linguistic variety, no teacher intervention, no strict control of materials
 
 **Roles:**
-- **Profesor:** facilitador, adapta al alumno, monitoriza, motiva, planifica, habla menos y escucha más
-- **Alumno:** negocia en grupo, enseñanza centrada en él, interacciones variadas → independencia, autoconfianza, cooperación
+- **Teacher:** facilitator, adapts to the learner, monitors, motivates, plans, talks less and listens more
+- **Learner:** negotiates in groups, learner-centred teaching, varied interactions → independence, self-confidence, cooperation
 
-**Competencia comunicativa:** (Ver [[competencia-comunicativa]] — mismo contenido que Tema 1)
+**Communicative competence:** (See [[communicative-competence]] — same content as Topic 1)
 
-### 3.2. Comunicación no verbal
+### 3.2. Non-Verbal Communication
 
-Los **dispositivos paralingüísticos** (gestos, expresión facial, etc.) son esenciales para la comunicación efectiva. Son **culturalmente condicionados**: una persona comunicativamente competente selecciona tanto lenguaje verbal como no verbal según la situación.
+**Paralinguistic devices** (gestures, facial expressions, etc.) are essential for effective communication. They are **culturally conditioned**: a communicatively competent person selects both verbal and non-verbal language according to the situation.
 
 **Total Physical Response (TPR) — James Asher:**
-- Coordinación de habla y acción, dirigido al hemisferio derecho
-- Características:
-  1. La comprensión precede a las destrezas productivas
-  2. Se retrasa la producción oral hasta afianzar la comprensión
-  3. Las destrezas de escucha y movimiento se transfieren a otras destrezas
-  4. Enseñar significado sobre forma
-  5. Minimizar el estrés del aprendizaje
-- El lenguaje se internaliza como **chunks completos**, no ítems léxicos aislados
-- Uso hábil del **imperativo** para enseñar gramática y léxico
-- Nivel objetivo: principiantes
+- Coordination of speech and action, directed at the right hemisphere
+- Features:
+  1. Comprehension precedes productive skills
+  2. Oral production is delayed until comprehension is established
+  3. Listening and movement skills transfer to other skills
+  4. Teaching meaning over form
+  5. Minimising learning stress
+- Language is internalised as **complete chunks**, not isolated lexical items
+- Skilful use of the **imperative** to teach grammar and vocabulary
+- Target level: beginners
 
-**Actividades TPR:**
+**TPR activities:**
 1. **Listening training:** storytelling, vocabulary action cards
-2. **Producción:** recontar historias con movimientos, role-play de situaciones cotidianas
-3. **Lectura/escritura:** crear historias con comandos y acciones (ej. Simon's Class Adventure)
+2. **Production:** retelling stories with movements, role-play of everyday situations
+3. **Reading/writing:** creating stories with commands and actions (e.g. Simon's Class Adventure)
 
-**Roles TPR:**
-- **Profesor:** director de escena, modela y presenta, selecciona material, corrige solo cuando beneficia sin estrés
-- **Alumno:** oyente y ejecutor, escucha y realiza acciones, monitoriza su progreso, habla cuando está listo
+**TPR roles:**
+- **Teacher:** stage director, models and presents, selects material, corrects only when beneficial without stress
+- **Learner:** listener and performer, listens and carries out actions, monitors own progress, speaks when ready
 
-## Para el examen
+## For the Exam
 
-**P: ¿Cuáles son los 3 principios del CLT?**
-R: Comunicación (actividades con comunicación real), tarea (tareas significativas) y significatividad (lenguaje significativo para el alumno).
+**Q: What are the 3 principles of CLT?**
+A: Communication (activities with real communication), task (meaningful tasks) and meaningfulness (language meaningful to the learner).
 
-**P: ¿Qué propuso Wilkins?**
-R: Organizar el currículo comunicativo en nociones (conceptos/significados) y categorías (actos de habla como pedir, ofrecer, negar).
+**Q: What did Wilkins propose?**
+A: Organising the communicative curriculum into notions (concepts/meanings) and categories (speech acts such as requesting, offering, refusing).
 
-**P: ¿Cuál es el rol del profesor en el CLT?**
-R: Facilitador del aprendizaje: adapta al alumno, monitoriza, motiva, planifica, habla menos y escucha más.
+**Q: What is the teacher's role in CLT?**
+A: Facilitator of learning: adapts to the learner, monitors, motivates, plans, talks less and listens more.
 
-**P: ¿Qué es el TPR y quién lo desarrolló?**
-R: Total Physical Response, de James Asher. Método que coordina habla y acción; la comprensión precede a la producción; se minimiza el estrés; se usa el imperativo.
+**Q: What is TPR and who developed it?**
+A: Total Physical Response, by James Asher. A method that coordinates speech and action; comprehension precedes production; stress is minimised; the imperative is used.
 
-**P: ¿Qué diferencia hay entre los roles del profesor en CLT y en TPR?**
-R: En CLT es facilitador (enseñanza centrada en el alumno). En TPR es director de escena (modela, presenta, decide qué enseñar).
+**Q: What is the difference between the teacher's role in CLT and in TPR?**
+A: In CLT the teacher is a facilitator (learner-centred teaching). In TPR the teacher is a stage director (models, presents, decides what to teach).
 
-## Conecta con
+## Connects With
 
-- [[tema-1-la-lengua-como-comunicacion]] — teoría de la comunicación, competencia comunicativa (base teórica)
-- [[tema-3]] — posible desarrollo de destrezas orales
+- [[tema-1-la-lengua-como-comunicacion]] — communication theory, communicative competence (theoretical basis)
+- [[tema-3]] — further development of oral skills

@@ -1,87 +1,87 @@
 ---
-tags: [metodología, enfoques, métodos, FLT, historia]
+tags: [methodology, approaches, methods, FLT, history]
 sources: [TOPIC 13revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Tema 13 — Historia de la evolución de la didáctica de las lenguas extranjeras. De los métodos de gramática-traducción a los enfoques actuales.
+# Topic 13 — History of the evolution of foreign language teaching. From grammar-translation methods to current approaches.
 
-**Legislación clave:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
-**Conceptos clave:** [[enfoques-y-métodos-FLT]], [[CLT]], [[TPR]], [[competencia-comunicativa]]
+**Key legislation:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
+**Key concepts:** [[FLT-approaches-and-methods]], [[CLT]], [[TPR]], [[communicative-competence]]
 
-## Síntesis
+## Summary
 
-1. Un **enfoque (approach)** es una teoría sobre la naturaleza del lenguaje y su aprendizaje. Un **método** describe cómo enseñar (actividades, técnicas, materiales).
-2. No existe un método perfecto; muchos profesores optan por un **enfoque ecléctico**.
-3. Los 6 enfoques principales: Tradicional, Estructural-Situacional, Cognitivo-Constructivista, Humanista, Natural/Comprensión, Comunicativo.
-4. Los enfoques comunicativos recientes incluyen: TBLT, CLIL, CBLT, CLL y Enfoque Orientado a la Acción.
-5. Los métodos van desde Grammar-Translation → Direct Method → Audio-Lingual → Audio-Visual → Silent Way → Suggestopedia → TPR → CLT.
-6. Factores de éxito en FLL: aptitud, motivación, edad, aprender a aprender, materiales auténticos, exposición regular, flexibilidad.
+1. An **approach** is a theory about the nature of language and its learning. A **method** describes how to teach (activities, techniques, materials).
+2. There is no perfect method; many teachers opt for an **eclectic approach**.
+3. The 6 main approaches: Traditional, Structural-Situational, Cognitive-Constructivist, Humanistic, Natural/Comprehension, Communicative.
+4. Recent communicative approaches include: TBLT, CLIL, CBLT, CLL and the Action-Oriented Approach.
+5. Methods range from Grammar-Translation → Direct Method → Audio-Lingual → Audio-Visual → Silent Way → Suggestopedia → TPR → CLT.
+6. Success factors in FLL: aptitude, motivation, age, learning to learn, authentic materials, regular exposure, flexibility.
 
-## Desarrollo
+## Development
 
-### 2. Enfoques
+### 2. Approaches
 
-| Enfoque | Época | Idea clave |
-|---------|-------|------------|
-| **Tradicional** | s. XVIII | Conocer = gramática para leer literatura. Lengua escrita. Grammar-Translation |
-| **Estructural-Situacional** | 1920-30s | Estructuralismo + conductismo. Hábitos por estímulo-respuesta. Audio-Lingual/Audio-Visual |
-| **Cognitivo-Constructivista** | 1960s | Chomsky + Piaget + Vygotsky. Lenguaje = sistema mental. Errores naturales. ZPD y scaffolding |
-| **Humanista** | — | Factores emocionales/afectivos. Suggestopedia, Silent Way |
-| **Natural/Comprensión** | — | Krashen + Terrell. Monitor Model. Comprensión antes que producción. Input (i+1), filtro afectivo |
-| **Comunicativo** | 1970s | Hymes + Wilkins. Comunicar eficazmente. Fluencia sobre precisión. CLT |
+| Approach | Period | Key idea |
+|----------|--------|----------|
+| **Traditional** | 18th c. | Knowledge = grammar to read literature. Written language. Grammar-Translation |
+| **Structural-Situational** | 1920-30s | Structuralism + behaviourism. Habits through stimulus-response. Audio-Lingual/Audio-Visual |
+| **Cognitive-Constructivist** | 1960s | Chomsky + Piaget + Vygotsky. Language = mental system. Natural errors. ZPD and scaffolding |
+| **Humanistic** | — | Emotional/affective factors. Suggestopedia, Silent Way |
+| **Natural/Comprehension** | — | Krashen + Terrell. Monitor Model. Comprehension before production. Input (i+1), affective filter |
+| **Communicative** | 1970s | Hymes + Wilkins. Communicate effectively. Fluency over accuracy. CLT |
 
-#### Enfoques comunicativos recientes
+#### Recent communicative approaches
 
-- **TBLT (Task-Based):** tareas como unidad central de planificación. Significado sobre forma.
-- **CLIL:** lengua adicional para aprender contenido y lengua simultáneamente. Colegios bilingües.
-- **CBLT (Competency-Based):** resultados definidos como competencias. Influencia del MCER.
-- **CLL (Cooperative):** intercambio estructurado en grupos (Kagan, 1994). Negociación de significado.
-- **Enfoque Orientado a la Acción:** MCER (2001). Alumnos como "agentes sociales". Tareas auténticas.
+- **TBLT (Task-Based):** tasks as the central unit of planning. Meaning over form.
+- **CLIL:** additional language used to learn content and language simultaneously. Bilingual schools.
+- **CBLT (Competency-Based):** outcomes defined as competences. Influence of the CEFR.
+- **CLL (Cooperative):** structured exchange in groups (Kagan, 1994). Negotiation of meaning.
+- **Action-Oriented Approach:** CEFR (2001). Learners as "social agents". Authentic tasks.
 
-### 2.2 Métodos
+### 2.2 Methods
 
-| Método | Enfoque | Características clave |
-|--------|---------|----------------------|
-| **Grammar-Translation** | Tradicional | Gramática + traducción + literatura. Lengua escrita. L1 como instrucción |
-| **Direct Method** | Natural | Comunicación oral, sin L1, gramática inductiva, vocabulario por contexto |
-| **Audio-Lingual** | Estructural-Situacional | Hábitos, diálogos memorizados, drills, evitar errores, laboratorio de idiomas |
-| **Audio-Visual** | Estructural-Situacional | Como Audio-Lingual + soporte visual (películas, imágenes) |
-| **Silent Way** | Humanista | Gattegno. Profesor habla mínimo. Autodescubrimiento. Regletas de colores |
-| **Suggestopedia** | Humanista | Lozanov. Música, relajación, sugestión positiva. Reducir ansiedad |
-| **TPR** | Natural | Asher. Habla + acción. Imperativo. Comprensión antes que producción |
-| **CLT** | Comunicativo | Richards y Rodgers. Comunicación real. Pair/group work. Fluencia + precisión |
+| Method | Approach | Key characteristics |
+|--------|----------|---------------------|
+| **Grammar-Translation** | Traditional | Grammar + translation + literature. Written language. L1 as medium of instruction |
+| **Direct Method** | Natural | Oral communication, no L1, inductive grammar, vocabulary through context |
+| **Audio-Lingual** | Structural-Situational | Habits, memorised dialogues, drills, error avoidance, language laboratory |
+| **Audio-Visual** | Structural-Situational | Like Audio-Lingual + visual support (films, images) |
+| **Silent Way** | Humanistic | Gattegno. Teacher speaks minimally. Self-discovery. Colour-coded rods |
+| **Suggestopedia** | Humanistic | Lozanov. Music, relaxation, positive suggestion. Reduce anxiety |
+| **TPR** | Natural | Asher. Speech + action. Imperative. Comprehension before production |
+| **CLT** | Communicative | Richards and Rodgers. Real communication. Pair/group work. Fluency + accuracy |
 
-#### Enfoque ecléctico
-Combina métodos directos e indirectos según contexto. Equilibra oral/escrito, precisión/fluencia. Flexible y adaptable.
+#### Eclectic approach
+Combines direct and indirect methods according to context. Balances oral/written, accuracy/fluency. Flexible and adaptable.
 
-### 3. Factores de éxito en FLL
+### 3. Success factors in FLL
 
-1. **Aptitud:** memoria, capacidad auditiva-vocal, detectar patrones
-2. **Motivación:** factor central
-3. **Edad:** cuanto antes, mejor
-4. **Aprender a aprender:** técnicas de memorización, ensayo mental
-5. **Materiales auténticos:** realia, contacto con nativos
-6. **Exposición regular:** poco pero bien
-7. **Flexibilidad:** adaptar métodos a necesidades individuales
+1. **Aptitude:** memory, auditory-vocal ability, pattern detection
+2. **Motivation:** central factor
+3. **Age:** the earlier, the better
+4. **Learning to learn:** memorisation techniques, mental rehearsal
+5. **Authentic materials:** realia, contact with native speakers
+6. **Regular exposure:** little but often
+7. **Flexibility:** adapt methods to individual needs
 
-## Para el examen
+## For the exam
 
-**P: ¿Cuál es la diferencia entre enfoque y método?**
-R: Enfoque = teoría sobre la naturaleza del lenguaje y su aprendizaje. Método = cómo enseñar (actividades, técnicas, materiales).
+**Q: What is the difference between an approach and a method?**
+A: Approach = theory about the nature of language and its learning. Method = how to teach (activities, techniques, materials).
 
-**P: Nombra los 6 enfoques principales en la historia de FLT.**
-R: Tradicional, Estructural-Situacional, Cognitivo-Constructivista, Humanista, Natural/Comprensión, Comunicativo.
+**Q: Name the 6 main approaches in the history of FLT.**
+A: Traditional, Structural-Situational, Cognitive-Constructivist, Humanistic, Natural/Comprehension, Communicative.
 
-**P: ¿Cuáles son los enfoques comunicativos más recientes?**
-R: TBLT, CLIL, CBLT, CLL (Cooperative) y Enfoque Orientado a la Acción (MCER).
+**Q: What are the most recent communicative approaches?**
+A: TBLT, CLIL, CBLT, CLL (Cooperative) and the Action-Oriented Approach (CEFR).
 
-**P: ¿Qué es el enfoque ecléctico?**
-R: Seleccionar y combinar elementos de diferentes métodos según las necesidades del alumno, contexto y objetivos. La mayoría de profesores lo prefieren.
+**Q: What is the eclectic approach?**
+A: Selecting and combining elements from different methods according to student needs, context and objectives. Most teachers prefer it.
 
-## Conecta con
+## Connects with
 
-- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — CLT y TPR en detalle
-- [[tema-6-linguistica-y-adquisicion]] — teorías de adquisición que fundamentan los enfoques
-- [[tema-14-metodos-y-tecnicas-competencia-comunicativa]] — desarrollo más detallado de técnicas
+- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — CLT and TPR in detail
+- [[tema-6-linguistica-y-adquisicion]] — acquisition theories underpinning the approaches
+- [[tema-14-metodos-y-tecnicas-competencia-comunicativa]] — more detailed development of techniques

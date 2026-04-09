@@ -1,48 +1,48 @@
 ---
-tags: [flashcards, tema-5, cultura, países-anglófonos]
+tags: [flashcards, topic-5, culture, english-speaking-countries]
 sources: [TOPIC 5 5revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Flashcards — Tema 5
+# Flashcards — Topic 5
 
-## Tarjeta 1
-**Pregunta:** ¿Qué incluye la competencia sociolingüística según Canale y Swain/MCER?
-**Respuesta:** Marcadores lingüísticos de relaciones sociales, convenciones de cortesía, expresiones populares, diferencias de registro, dialectos y acentos.
-**Tema:** [[tema-5-paises-de-habla-inglesa]]
+## Card 1
+**Question:** What does sociolinguistic competence include according to Canale and Swain/CEFR?
+**Answer:** Linguistic markers of social relationships, politeness conventions, popular expressions, register differences, dialects and accents.
+**Topic:** [[tema-5-paises-de-habla-inglesa]]
 
-## Tarjeta 2
-**Pregunta:** ¿Cuáles son los 4 países del UK, sus capitales y características principales?
-**Respuesta:** Inglaterra (Londres, Midlands industriales), Escocia (Edimburgo, whisky/turismo), Gales (Cardiff, cultura gaélica), Irlanda del Norte (Belfast, agrícola).
-**Tema:** [[tema-5-paises-de-habla-inglesa]]
+## Card 2
+**Question:** What are the 4 countries of the UK, their capitals and main characteristics?
+**Answer:** England (London, industrial Midlands), Scotland (Edinburgh, whisky/tourism), Wales (Cardiff, Gaelic culture), Northern Ireland (Belfast, agricultural).
+**Topic:** [[tema-5-paises-de-habla-inglesa]]
 
-## Tarjeta 3
-**Pregunta:** Cita 3 escritores importantes del UK y sus obras.
-**Respuesta:** Shakespeare (Romeo and Juliet), J.K. Rowling (Harry Potter), Roald Dahl (Charlie and the Chocolate Factory). Otros: Conan Doyle, Kipling, Ken Follet.
-**Tema:** [[tema-5-paises-de-habla-inglesa]]
+## Card 3
+**Question:** Name 3 important UK writers and their works.
+**Answer:** Shakespeare (Romeo and Juliet), J.K. Rowling (Harry Potter), Roald Dahl (Charlie and the Chocolate Factory). Others: Conan Doyle, Kipling, Ken Follet.
+**Topic:** [[tema-5-paises-de-habla-inglesa]]
 
-## Tarjeta 4
-**Pregunta:** ¿Cuándo declaró EEUU su independencia y quién fue su primer presidente?
-**Respuesta:** Independencia el 4 de julio de 1776. Primer presidente: George Washington (1789).
-**Tema:** [[tema-5-paises-de-habla-inglesa]]
+## Card 4
+**Question:** When did the USA declare independence and who was its first president?
+**Answer:** Independence on 4 July 1776. First president: George Washington (1789).
+**Topic:** [[tema-5-paises-de-habla-inglesa]]
 
-## Tarjeta 5
-**Pregunta:** ¿Qué es la Commonwealth y cuántos países la forman?
-**Respuesta:** Asociación de 53 países independientes con raíces en las colonias británicas. Incluye UK, Australia, Nueva Zelanda, India, Jamaica, Kenia, Malta, Malasia.
-**Tema:** [[tema-5-paises-de-habla-inglesa]]
+## Card 5
+**Question:** What is the Commonwealth and how many countries does it include?
+**Answer:** An association of 53 independent countries with roots in British colonies. It includes the UK, Australia, New Zealand, India, Jamaica, Kenya, Malta, Malaysia.
+**Topic:** [[tema-5-paises-de-habla-inglesa]]
 
-## Tarjeta 6
-**Pregunta:** ¿Cómo se integran las 4 destrezas con contenido cultural?
-**Respuesta:** Listening: diálogos cotidianos, TV. Reading: folletos, graded readers. Speaking: role-plays, presentaciones. Writing: folletos turísticos, emails, invitaciones.
-**Tema:** [[tema-5-paises-de-habla-inglesa]]
+## Card 6
+**Question:** How are the 4 skills integrated with cultural content?
+**Answer:** Listening: everyday dialogues, TV. Reading: brochures, graded readers. Speaking: role-plays, presentations. Writing: tourist brochures, emails, invitations.
+**Topic:** [[tema-5-paises-de-habla-inglesa]]
 
-## Tarjeta 7
-**Pregunta:** ¿Cuándo llegaron los maoríes a Nueva Zelanda y qué tratado es clave?
-**Respuesta:** Los maoríes llegaron hace ~1000 años. El Tratado de Waitangi (1840) estableció la ley británica y es clave en la historia del país.
-**Tema:** [[tema-5-paises-de-habla-inglesa]]
+## Card 7
+**Question:** When did the Maori arrive in New Zealand and what is the key treaty?
+**Answer:** The Maori arrived ~1000 years ago. The Treaty of Waitangi (1840) established British law and is a key milestone in the country's history.
+**Topic:** [[tema-5-paises-de-habla-inglesa]]
 
-## Tarjeta 8
-**Pregunta:** ¿Por qué Canadá es un país bilingüe?
-**Respuesta:** Tuvo colonias francesas hasta 1763. El francés se mantiene en zonas como Montreal, mientras el inglés se habla en la mayoría del territorio. Es oficialmente bilingüe.
-**Tema:** [[tema-5-paises-de-habla-inglesa]]
+## Card 8
+**Question:** Why is Canada a bilingual country?
+**Answer:** It had French colonies until 1763. French remains spoken in areas like Montreal, while English is spoken across most of the territory. It is officially bilingual.
+**Topic:** [[tema-5-paises-de-habla-inglesa]]

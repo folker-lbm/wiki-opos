@@ -1,138 +1,138 @@
 ---
-tags: [comunicación, lenguaje, competencia-comunicativa, lengua-oral, lengua-escrita]
+tags: [communication, language, communicative-competence, oral-language, written-language]
 sources: [TOPIC 1revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Tema 1 — La lengua como comunicación: lenguaje oral y lenguaje escrito. Factores que definen una situación comunicativa: emisor, receptor, funcionalidad y contexto.
+# Topic 1 — Language as Communication: Oral and Written Language. Factors That Define a Communicative Situation: Sender, Receiver, Function and Context.
 
-**Legislación clave:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
-**Conceptos clave:** [[competencia-comunicativa]], [[funciones-del-lenguaje]], [[fonética-y-fonología]], [[teoría-de-la-comunicación]]
+**Key legislation:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
+**Key concepts:** [[communicative-competence]], [[functions-of-language]], [[phonetics-and-phonology]], [[communication-theory]]
 
-## Síntesis
+## Summary
 
-1. El lenguaje es un sistema de signos combinados según reglas convencionales para transmitir un mensaje.
-2. Sus características distintivas son: desplazamiento, arbitrariedad, productividad, transmisión cultural, carácter discreto y canal vocal-auditivo.
-3. Las funciones del lenguaje se clasifican según **Jacobson** (6 funciones: referencial, expresiva, fática, poética, performativa, metalingüística) y **Halliday** (3 macrofunciones: ideacional, interpersonal, textual).
-4. La **competencia comunicativa** (Hymes) amplía la competencia lingüística de Chomsky incluyendo las reglas de uso. El RD 157/2022 la desglosa en 4 subcompetencias: gramatical, discursiva, estratégica y sociolingüística.
-5. El lenguaje oral es dinámico, espontáneo y ligado al tiempo; el escrito es estático, planificado y ligado al espacio (Crystal).
-6. La fonética estudia los fonemas (unidades mínimas de sonido con valor distintivo); la fonología estudia el aspecto abstracto de los sonidos.
-7. Los modelos de comunicación principales son el dinámico y el lineal (Shannon y Weaver: emisor, medio, receptor).
-8. Halliday define el contexto de situación mediante field (tema), mode (canal) y tenor (participantes).
+1. Language is a system of signs combined according to conventional rules to transmit a message.
+2. Its distinctive features are: displacement, arbitrariness, productivity, cultural transmission, discreteness and vocal-auditory channel.
+3. The functions of language are classified according to **Jacobson** (6 functions: referential, expressive, phatic, poetic, performative, metalinguistic) and **Halliday** (3 metafunctions: ideational, interpersonal, textual).
+4. **Communicative competence** (Hymes) expands Chomsky's linguistic competence by including rules of use. RD 157/2022 breaks it down into 4 sub-competences: grammatical, discourse, strategic and sociolinguistic.
+5. Oral language is dynamic, spontaneous and time-bound; written language is static, planned and space-bound (Crystal).
+6. Phonetics studies phonemes (minimal units of sound with distinctive value); phonology studies the abstract aspect of sounds.
+7. The main communication models are the dynamic and the linear (Shannon and Weaver: sender, medium, receiver).
+8. Halliday defines the context of situation through field (topic), mode (channel) and tenor (participants).
 
-## Desarrollo
+## Development
 
-### 2. La lengua como comunicación
+### 2. Language as Communication
 
-El lenguaje es un sistema de signos. Krashen distinguió entre aprender (precisión) y adquirir (fluidez) una lengua. Chomsky destacó su naturaleza estructural, innata y universal.
+Language is a system of signs. Krashen distinguished between learning (accuracy) and acquiring (fluency) a language. Chomsky highlighted its structural, innate and universal nature.
 
-**Características del lenguaje:**
-- **Señales comunicativas** (intencionales) vs. **señales informativas** (no intencionales)
-- **Desplazamiento:** hablar de eventos distantes en tiempo y espacio
-- **Arbitrariedad:** no hay vínculo entre forma lingüística y realidad
-- **Productividad:** capacidad infinita de crear significados nuevos
-- **Transmisión cultural:** el lenguaje pasa de generación en generación
-- **Carácter discreto:** los sonidos son significativamente distintos
-- **Canal vocal-auditivo:** producción vocal, percepción auditiva
-- **Desvanecimiento rápido:** las señales auditivas desaparecen rápidamente
-- **Especialización:** los sonidos del habla solo sirven para señalar significado
-- **Reciprocidad:** todo emisor puede ser receptor y viceversa
+**Features of language:**
+- **Communicative signals** (intentional) vs. **informative signals** (unintentional)
+- **Displacement:** talking about events distant in time and space
+- **Arbitrariness:** no link between linguistic form and reality
+- **Productivity:** infinite capacity to create new meanings
+- **Cultural transmission:** language is passed from generation to generation
+- **Discreteness:** sounds are meaningfully distinct
+- **Vocal-auditory channel:** vocal production, auditory perception
+- **Rapid fading:** auditory signals disappear quickly
+- **Specialisation:** speech sounds serve only to signal meaning
+- **Reciprocity:** every sender can be a receiver and vice versa
 
-**Funciones del lenguaje:**
-- **Jacobson:** referencial, expresiva, fática, poética, performativa, metalingüística
-- **Halliday:** ideacional (percepción del mundo), interpersonal (relaciones), textual (adecuación al contexto)
+**Functions of language:**
+- **Jacobson:** referential, expressive, phatic, poetic, performative, metalinguistic
+- **Halliday:** ideational (perception of the world), interpersonal (relationships), textual (appropriateness to context)
 
-### 3. Competencia comunicativa
+### 3. Communicative Competence
 
-- **Chomsky:** competencia = conocimiento subconsciente de las reglas gramaticales
-- **Hymes:** amplía con las reglas de uso → **competencia comunicativa** con 4 rasgos:
-  1. **Potencial sistemático:** capacidad de crear lenguaje
-  2. **Adecuación:** saber qué lenguaje usar en cada situación y contexto
-  3. **Viabilidad:** saber qué es posible en la lengua
-  4. **Ocurrencia:** saber con qué frecuencia se dice algo
+- **Chomsky:** competence = subconscious knowledge of grammatical rules
+- **Hymes:** expanded with rules of use → **communicative competence** with 4 features:
+  1. **Systematic potential:** ability to create language
+  2. **Appropriacy:** knowing what language to use in each situation and context
+  3. **Feasibility:** knowing what is possible in the language
+  4. **Occurrence:** knowing how frequently something is said
 
-- **Canale y Swain** / **MCER** → adaptación para la enseñanza
-- **RD 157/2022** — 4 subcompetencias:
-  1. **Gramatical:** poner en práctica las unidades lingüísticas según las reglas
-  2. **Discursiva:** usar diferentes tipos de discurso de forma efectiva
-  3. **Estratégica:** ajustar la comunicación, reparar fallos, compensar lagunas
-  4. **Sociolingüística y sociocultural:** adecuar los enunciados al contexto social y cultural
+- **Canale and Swain** / **CEFR** → adaptation for teaching
+- **RD 157/2022** — 4 sub-competences:
+  1. **Grammatical:** putting linguistic units into practice according to rules
+  2. **Discourse:** using different types of discourse effectively
+  3. **Strategic:** adjusting communication, repairing breakdowns, compensating for gaps
+  4. **Sociolinguistic and sociocultural:** adapting utterances to the social and cultural context
 
-### 4. Lenguaje oral y escrito
+### 4. Oral and Written Language
 
-**Lenguaje oral:**
-- La fonética estudia los **fonemas** (unidades mínimas de sonido que cambian significado: bat/cat)
-- La fonología estudia el aspecto abstracto de los sonidos
-- **Fonemas** (abstractos, "en la mente") → **fonos** (realizaciones concretas, "en la boca") → **alófonos** (variantes de un fonema)
-- **Par mínimo:** dos palabras idénticas excepto un fonema (pat/bat)
-- **Conjunto mínimo:** grupo de palabras diferenciadas por un fonema en la misma posición
+**Oral language:**
+- Phonetics studies **phonemes** (minimal units of sound that change meaning: bat/cat)
+- Phonology studies the abstract aspect of sounds
+- **Phonemes** (abstract, "in the mind") → **phones** (concrete realisations, "in the mouth") → **allophones** (variants of a phoneme)
+- **Minimal pair:** two words identical except for one phoneme (pat/bat)
+- **Minimal set:** group of words differentiated by one phoneme in the same position
 
-**Lenguaje escrito:**
-- Sistemas de escritura basados en **grafemas** (marcas visibles que representan sonidos)
-- **Fonológicos:** relación clara fonema-grafema (español, inglés)
-- **No fonológicos:** pictográficos, ideográficos, jeroglíficos
+**Written language:**
+- Writing systems based on **graphemes** (visible marks representing sounds)
+- **Phonological:** clear phoneme-grapheme relationship (Spanish, English)
+- **Non-phonological:** pictographic, ideographic, hieroglyphic
 
-**Diferencias (Crystal):**
-| Oral | Escrito |
+**Differences (Crystal):**
+| Oral | Written |
 |------|---------|
-| Ligado al tiempo, dinámico | Ligado al espacio, estático |
-| Ondas de presión (vocal) | Grafos (marcas en superficie) |
-| Espontáneo, oraciones simples | Organizado, oraciones complejas |
-| Claves extralingüísticas (gestos) | Sin contacto visual |
-| Función fática (social) | Registro de hechos e ideas |
-| Prosodia, entonación, ritmo | Páginas, líneas, puntuación |
+| Time-bound, dynamic | Space-bound, static |
+| Pressure waves (vocal) | Graphs (marks on a surface) |
+| Spontaneous, simple sentences | Organised, complex sentences |
+| Extralinguistic cues (gestures) | No visual contact |
+| Phatic function (social) | Record of facts and ideas |
+| Prosody, intonation, rhythm | Pages, lines, punctuation |
 
-### 5. Teoría de la comunicación
+### 5. Communication Theory
 
-**Comunicación:** intercambio de significado a través de un sistema común de símbolos.
+**Communication:** exchange of meaning through a common system of symbols.
 
-**McLuhan:** "el medio es el mensaje" — la forma del mensaje cambia según su propósito y destino.
+**McLuhan:** "the medium is the message" — the form of the message changes according to its purpose and destination.
 
-**Modelos:**
-- **Dinámicos:** centrados en aspectos cognitivos, emocionales y artísticos en su contexto sociocultural
-- **Lineales:** esquemáticos; comunicación exitosa = el receptor decodifica lo que el emisor codificó
+**Models:**
+- **Dynamic:** focused on cognitive, emotional and artistic aspects within their sociocultural context
+- **Linear:** schematic; successful communication = the receiver decodes what the sender encoded
 
-**Shannon y Weaver** — elementos:
-1. **Emisor:** origina el mensaje
-2. **Medio de transmisión:** con ruido y distorsión
-3. **Receptor:** reconstruye el mensaje del emisor
+**Shannon and Weaver** — elements:
+1. **Sender:** originates the message
+2. **Transmission medium:** with noise and distortion
+3. **Receiver:** reconstructs the sender's message
 
-**Factores clave:** fuente, canal, código, mensaje, destino, entropía (ruido), entropía negativa (interpretación), redundancia (repetición), feedback, contexto.
+**Key factors:** source, channel, code, message, destination, entropy (noise), negative entropy (interpretation), redundancy (repetition), feedback, context.
 
-**Halliday — contexto de situación:**
-1. **Field of Discourse:** qué está ocurriendo (tema de la acción social)
-2. **Mode of Discourse:** canal o medio de comunicación
-3. **Tenor of Discourse:** quién participa (estatus y roles)
+**Halliday — context of situation:**
+1. **Field of Discourse:** what is happening (topic of social action)
+2. **Mode of Discourse:** channel or medium of communication
+3. **Tenor of Discourse:** who is participating (status and roles)
 
-### 6. Aplicación en el aula
+### 6. Classroom Application
 
-- La competencia lingüística es la más relacionada con este tema (RD 157/2022)
-- **Competencia digital:** actividades online para practicar las 4 destrezas (Kahoot, Plickers)
-- **Fomento de la lectura:** rincón de lectura en inglés, Mad Read (Educa Madrid)
-- **Talleres de escritura:** cuentos cortos, cómics, poemas
-- **Role-plays:** actividad comunicativa efectiva en la fase de producción, vinculada a la inteligencia interpersonal (inteligencias múltiples)
-- **Herramientas digitales:** Canva, iMovie, CapCut para simulaciones y entornos virtuales
+- Linguistic competence is the most related to this topic (RD 157/2022)
+- **Digital competence:** online activities to practise the 4 skills (Kahoot, Plickers)
+- **Reading promotion:** English reading corner, Mad Read (Educa Madrid)
+- **Writing workshops:** short stories, comics, poems
+- **Role-plays:** effective communicative activity in the production phase, linked to interpersonal intelligence (multiple intelligences)
+- **Digital tools:** Canva, iMovie, CapCut for simulations and virtual environments
 
-## Para el examen
+## For the Exam
 
-**P: ¿Qué diferencia hay entre la competencia de Chomsky y la de Hymes?**
-R: Chomsky se limitó al conocimiento gramatical (competencia lingüística). Hymes añadió las reglas de uso: saber cuándo, dónde y con quién usar el lenguaje → competencia comunicativa.
+**Q: What is the difference between Chomsky's and Hymes's concept of competence?**
+A: Chomsky limited himself to grammatical knowledge (linguistic competence). Hymes added rules of use: knowing when, where and with whom to use language → communicative competence.
 
-**P: ¿Cuáles son las 4 subcompetencias del RD 157/2022?**
-R: Gramatical, discursiva, estratégica y sociolingüística/sociocultural.
+**Q: What are the 4 sub-competences of RD 157/2022?**
+A: Grammatical, discourse, strategic and sociolinguistic/sociocultural.
 
-**P: ¿Qué diferencia fundamental hay entre lenguaje oral y escrito según Crystal?**
-R: El oral es dinámico y ligado al tiempo (ambos participantes presentes); el escrito es estático y ligado al espacio (escritor y lector separados en tiempo y lugar).
+**Q: What is the fundamental difference between oral and written language according to Crystal?**
+A: Oral language is dynamic and time-bound (both participants present); written language is static and space-bound (writer and reader separated in time and place).
 
-**P: ¿Cuáles son los 3 componentes del contexto de situación de Halliday?**
-R: Field (tema), mode (canal) y tenor (participantes y sus roles).
+**Q: What are the 3 components of Halliday's context of situation?**
+A: Field (topic), mode (channel) and tenor (participants and their roles).
 
-**P: ¿Qué modelo de comunicación proponen Shannon y Weaver?**
-R: Modelo lineal con tres elementos: emisor, medio de transmisión (con ruido) y receptor.
+**Q: What communication model do Shannon and Weaver propose?**
+A: A linear model with three elements: sender, transmission medium (with noise) and receiver.
 
-## Conecta con
+## Connects With
 
-- [[Tema-2]] — probablemente amplía sobre competencia comunicativa y metodología
-- [[Tema-3]] — posible relación con la comunicación oral en el aula
-- [[Tema-5]] — posible desarrollo de las destrezas lingüísticas
+- [[Tema-2]] — expands on communicative competence and methodology
+- [[Tema-3]] — related to oral communication in the classroom
+- [[Tema-5]] — further development of language skills

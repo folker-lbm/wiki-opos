@@ -1,137 +1,137 @@
 ---
-tags: [destrezas, listening, speaking, reading, writing, competencia-comunicativa]
+tags: [skills, listening, speaking, reading, writing, communicative-competence]
 sources: [TOPIC 3revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Tema 3 — Desarrollo de las destrezas lingüísticas: comprensión y expresión oral, comprensión y expresión escrita. La competencia comunicativa en inglés.
+# Topic 3 — Development of Language Skills: Listening and Speaking, Reading and Writing. Communicative Competence in English.
 
-**Legislación clave:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
-**Conceptos clave:** [[destrezas-lingüísticas]], [[competencia-comunicativa]], [[synthetic-phonics]]
+**Key legislation:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
+**Key concepts:** [[language-skills]], [[communicative-competence]], [[synthetic-phonics]]
 
-## Síntesis
+## Summary
 
-1. Las 4 destrezas se clasifican en: **medio auditivo** (listening, speaking) y **medio visual** (reading, writing); **receptivas** (listening, reading) y **productivas** (speaking, writing).
-2. En listening, la comprensión implica 3 procesos: identificar contenidos, seleccionar lo relevante e interpretar, y retener la información.
-3. Harmer distingue **macro skills** (predecir, extraer información general/específica) y **micro skills** (inferir, deducir del contexto, reconocer marcadores discursivos).
-4. Las actividades siguen el esquema **pre-, while-, post-** tanto en listening como en reading (Alburquerque).
-5. En speaking hay 3 fases: warm up, practice/accuracy (práctica guiada) y production/communication (producción libre).
-6. La lectura se enseña mediante **synthetic phonics** (fonema → grafema → blending). Destrezas: **skimming** (idea general) y **scanning** (información específica).
-7. Las destrezas de escritura (Mathews): gráficas, gramaticales, estilísticas, retóricas y organizativas.
-8. La **integración de destrezas** es fundamental: receptivas antes que productivas, orales antes que escritas. Beneficios: continuidad, realismo, variación, revisión, confianza.
+1. The 4 skills are classified by: **auditory medium** (listening, speaking) and **visual medium** (reading, writing); **receptive** (listening, reading) and **productive** (speaking, writing).
+2. In listening, comprehension involves 3 processes: identifying content, selecting what is relevant and interpreting it, and retaining the information.
+3. Harmer distinguishes **macro skills** (predicting, extracting general/specific information) and **micro skills** (inferring, deducing from context, recognising discourse markers).
+4. Activities follow the **pre-, while-, post-** pattern for both listening and reading (Alburquerque).
+5. In speaking there are 3 phases: warm up, practice/accuracy (guided practice) and production/communication (free production).
+6. Reading is taught through **synthetic phonics** (phoneme → grapheme → blending). Skills: **skimming** (general idea) and **scanning** (specific information).
+7. Writing skills (Mathews): graphic, grammatical, stylistic, rhetorical and organisational.
+8. **Skills integration** is fundamental: receptive before productive, oral before written. Benefits: continuity, realism, variation, revision, confidence.
 
-## Desarrollo
+## Development
 
-### 2. Medio auditivo: la palabra hablada
+### 2. Auditory Medium: The Spoken Word
 
 #### 2.1 Listening
 
-**3 procesos de comprensión oral:**
-1. **Identificar** contenidos léxicos, gramaticales y fonéticos
-2. **Seleccionar** los elementos más relevantes para interpretar el mensaje
-3. **Retener** la información durante un período duradero
+**3 processes of listening comprehension:**
+1. **Identifying** lexical, grammatical and phonetic content
+2. **Selecting** the most relevant elements to interpret the message
+3. **Retaining** the information over a lasting period
 
-**Enseñanza del listening (Harmer):**
-- **Confianza:** no se espera que entiendan cada palabra (idea general o detalles específicos)
-- **Propósito:** crear expectativas e interés
-- **Tarea:** saber qué hacer con el texto antes, durante y después
+**Teaching listening (Harmer):**
+- **Confidence:** students are not expected to understand every word (general idea or specific details)
+- **Purpose:** create expectations and interest
+- **Task:** know what to do with the text before, during and after
 
-**Destrezas del oyente (Harmer):**
-- **Macro skills:** predecir, extraer información específica y general (gist)
-- **Micro skills:** inferir opinión y actitud, deducir significado del contexto, reconocer marcadores discursivos
+**Listener skills (Harmer):**
+- **Macro skills:** predicting, extracting specific and general information (gist)
+- **Micro skills:** inferring opinion and attitude, deducing meaning from context, recognising discourse markers
 
-**Actividades (Alburquerque):**
-- **Pre-listening:** despertar interés, crear expectativas, previsualizar vocabulario
-- **While-listening:** gap filling, detectar errores, Chinese whispers, verdadero/falso, multiple choice
-- **Post-listening:** role-play, resumir, secuenciar → usar la información extraída
+**Activities (Alburquerque):**
+- **Pre-listening:** arousing interest, creating expectations, previewing vocabulary
+- **While-listening:** gap filling, error detection, Chinese whispers, true/false, multiple choice
+- **Post-listening:** role-play, summarising, sequencing → using the information extracted
 
 #### 2.2 Speaking
 
-**Enseñanza del speaking:**
-- Rimas, canciones, chants → motivación y sensación de progreso
-- **Lenguaje formulaico:** saludos, rutinas, classroom language, estrategias comunicativas, permisos
-- Speech bubbles en las paredes del aula
+**Teaching speaking:**
+- Rhymes, songs, chants → motivation and sense of progress
+- **Formulaic language:** greetings, routines, classroom language, communicative strategies, permissions
+- Speech bubbles on classroom walls
 
-**3 fases de actividades orales:**
-1. **Warm up:** rutinas diarias (pasar lista, saludos, tiempo)
-2. **Practice/accuracy:** práctica guiada, imitación, repetición, Grammar Chants, retelling, tongue twisters. Trabajo en parejas/grupos esencial
-3. **Production/communication:** producción libre, eligen qué y cómo decir. No corregir demasiado rápido. Describir imágenes, adivinar objetos, show and tell
+**3 phases of oral activities:**
+1. **Warm up:** daily routines (register, greetings, weather)
+2. **Practice/accuracy:** guided practice, imitation, repetition, Grammar Chants, retelling, tongue twisters. Pair/group work is essential
+3. **Production/communication:** free production, students choose what and how to say it. Do not correct too quickly. Describing pictures, guessing objects, show and tell
 
-### 3. Medio visual: la palabra escrita
+### 3. Visual Medium: The Written Word
 
 #### 3.1 Reading
 
-**Propósitos de la lectura:**
-- **For action:** mapas, recetas
-- **For information:** conocimiento, cultura
-- **For entertainment:** placer
+**Purposes of reading:**
+- **For action:** maps, recipes
+- **For information:** knowledge, culture
+- **For entertainment:** pleasure
 
-**Synthetic phonics:** método para enseñar a leer. Fonemas asociados a grafemas se pronuncian aislados y se mezclan (blending). Ej: "shop" → "sh" + "o" + "p". Métodos populares: Jolly Phonics. Desde preescolar.
+**Synthetic phonics:** method for teaching reading. Phonemes associated with graphemes are pronounced in isolation and blended. E.g.: "shop" → "sh" + "o" + "p". Popular methods: Jolly Phonics. From pre-school.
 
-**Destrezas lectoras:**
-- **Skimming:** lectura rápida para la idea general (sugerir títulos)
-- **Scanning:** lectura para información específica (subrayar)
-- Micro y macro skills similares al listening
+**Reading skills:**
+- **Skimming:** quick reading for the general idea (suggest titles)
+- **Scanning:** reading for specific information (underlining)
+- Micro and macro skills similar to listening
 
-**Actividades (Alburquerque):**
-- **Pre-reading:** generar interés, skimming, revisar vocabulario
-- **While-reading:** idea general, sugerir título, deducir significado del contexto
-- **Post-reading:** preguntas de comprensión, resumir, debatir, dibujar, role-play
+**Activities (Alburquerque):**
+- **Pre-reading:** generating interest, skimming, reviewing vocabulary
+- **While-reading:** general idea, suggest a title, deduce meaning from context
+- **Post-reading:** comprehension questions, summarising, debating, drawing, role-play
 
 #### 3.2 Writing
 
-**Dificultades:** falta de feedback, falta de dispositivos paralingüísticos, falta de contexto situacional.
+**Difficulties:** lack of feedback, lack of paralinguistic devices, lack of situational context.
 
-**Etapas iniciales:** guided copying (crosswords, matching, sequencing, classifying).
+**Initial stages:** guided copying (crosswords, matching, sequencing, classifying).
 
-**Synthetic phonics en escritura:** palabras fáciles de segmentar + tricky words (ortografía irregular).
+**Synthetic phonics in writing:** easily segmentable words + tricky words (irregular spelling).
 
-**Destrezas escritas (Mathews):**
-1. **Gráficas:** grafemas, ortografía, puntuación, formato
-2. **Gramaticales:** variedad de patrones oracionales
-3. **Estilísticas:** significado preciso en distintos registros
-4. **Retóricas:** dispositivos de cohesión para secuencia lógica
-5. **Organizativas:** secuenciar ideas, rechazar información irrelevante
+**Writing skills (Mathews):**
+1. **Graphic:** graphemes, spelling, punctuation, layout
+2. **Grammatical:** variety of sentence patterns
+3. **Stylistic:** precise meaning across different registers
+4. **Rhetorical:** cohesion devices for logical sequence
+5. **Organisational:** sequencing ideas, rejecting irrelevant information
 
-**Actividades:**
-- **Escritura guiada inicial:** nivel palabra (listas, picture-dictionaries, crosswords) y nivel oración (captions, speech bubbles, secuenciar oraciones)
-- **Producción libre:** cartas, invitaciones, tarjetas → destrezas organizativas
+**Activities:**
+- **Initial guided writing:** word level (lists, picture-dictionaries, crosswords) and sentence level (captions, speech bubbles, sequencing sentences)
+- **Free production:** letters, invitations, cards → organisational skills
 
-### 4. Integración de destrezas
+### 4. Skills Integration
 
-Orden natural: **receptivas antes que productivas, orales antes que escritas**.
+Natural order: **receptive before productive, oral before written**.
 
-La integración más común es **por tema** (leer, escribir, escuchar y hablar sobre un mismo tema).
+The most common integration is **by topic** (reading, writing, listening and speaking about the same topic).
 
-**Beneficios:**
-1. **Continuidad:** actividades relacionadas, más input que output
-2. **Realismo:** situaciones de la vida real
-3. **Adecuación:** lenguaje apropiado
-4. **Variación y motivación**
-5. **Revisión:** reciclar vocabulario y gramática
-6. **Confianza:** compensar debilidades con fortalezas
+**Benefits:**
+1. **Continuity:** related activities, more input than output
+2. **Realism:** real-life situations
+3. **Appropriacy:** appropriate language
+4. **Variation and motivation**
+5. **Revision:** recycling vocabulary and grammar
+6. **Confidence:** compensating weaknesses with strengths
 
-La integración conduce naturalmente a la [[competencia-comunicativa]].
+Integration naturally leads to [[communicative-competence]].
 
-## Para el examen
+## For the Exam
 
-**P: ¿Cómo se clasifican las 4 destrezas lingüísticas?**
-R: Por medio: auditivo (listening, speaking) y visual (reading, writing). Por tipo: receptivas (listening, reading) y productivas (speaking, writing).
+**Q: How are the 4 language skills classified?**
+A: By medium: auditory (listening, speaking) and visual (reading, writing). By type: receptive (listening, reading) and productive (speaking, writing).
 
-**P: ¿Cuáles son los 3 procesos de la comprensión oral?**
-R: Identificar contenidos (léxicos, gramaticales, fonéticos), seleccionar lo relevante para interpretar, y retener la información.
+**Q: What are the 3 processes of listening comprehension?**
+A: Identifying content (lexical, grammatical, phonetic), selecting what is relevant to interpret, and retaining the information.
 
-**P: ¿Qué son skimming y scanning?**
-R: Skimming: lectura rápida para la idea general. Scanning: lectura para encontrar información específica.
+**Q: What are skimming and scanning?**
+A: Skimming: quick reading for the general idea. Scanning: reading to find specific information.
 
-**P: ¿Qué es el synthetic phonics?**
-R: Método para enseñar a leer en inglés. Los fonemas asociados a grafemas se pronuncian aislados y se mezclan (blending). Ej: "shop" → "sh"+"o"+"p".
+**Q: What is synthetic phonics?**
+A: A method for teaching reading in English. Phonemes associated with graphemes are pronounced in isolation and blended. E.g.: "shop" → "sh"+"o"+"p".
 
-**P: ¿En qué orden se integran las destrezas?**
-R: Receptivas antes que productivas, orales antes que escritas. La integración más común es por tema.
+**Q: In what order are skills integrated?**
+A: Receptive before productive, oral before written. The most common integration is by topic.
 
-## Conecta con
+## Connects With
 
-- [[tema-1-la-lengua-como-comunicacion]] — base teórica: lenguaje oral y escrito
-- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — CLT y enfoque comunicativo como marco
+- [[tema-1-la-lengua-como-comunicacion]] — theoretical basis: oral and written language
+- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — CLT and the communicative approach as a framework

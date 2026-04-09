@@ -1,110 +1,110 @@
 ---
-tags: [lingüística, adquisición, L1, L2, teorías, aprendizaje]
+tags: [linguistics, acquisition, L1, L2, theories, learning]
 sources: [TOPIC 6revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Tema 6 — Aportaciones de la lingüística a las lenguas extranjeras. El proceso del aprendizaje lingüístico. Semejanzas y diferencias entre la adquisición de la primera lengua y la lengua extranjera.
+# Topic 6 — Contributions of Linguistics to Foreign Languages. The Language Learning Process. Similarities and Differences Between First Language and Foreign Language Acquisition.
 
-**Legislación clave:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
-**Conceptos clave:** [[teorías-adquisición-lenguas]], [[modelo-monitor-krashen]], [[competencia-comunicativa]]
+**Key legislation:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
+**Key concepts:** [[language-acquisition-theories]], [[krashen-monitor-model]], [[communicative-competence]]
 
-## Síntesis
+## Summary
 
-1. La **lingüística aplicada** estudia el proceso de adquisición de lenguas y aplica ese conocimiento a la enseñanza (Saussure, Bloomfield, Chomsky, Hymes).
-2. La **gramática** tiene 4 componentes: fonológico, semántico, sintáctico y morfológico.
-3. Teorías de adquisición de L1: imitación (Skinner), innatismo/LAD (Chomsky), desarrollo cognitivo (Piaget) e input estructurado/motherese (Snow).
-4. Teorías de adquisición de L2: conductismo (Skinner), cognitivismo (Piaget), modelo monitor con 5 hipótesis (Krashen) y constructivismo (Piaget).
-5. Diferencias L1/L2: transferencia negativa, consciencia del proceso, situación artificial, menos tiempo/exposición, motivación diferente, input diferente.
-6. Similitudes L1/L2: procesos cognitivos, errores similares, mismas destrezas, gramática inductiva, repetición del modelo, orden natural.
-7. Implicaciones para la enseñanza: motivar (filtro afectivo), respetar el período de silencio, fases de imitación, input comprensible (i+1), reflexión lingüística, enseñar a aprender, errores como evidencia positiva.
+1. **Applied linguistics** studies the language acquisition process and applies that knowledge to teaching (Saussure, Bloomfield, Chomsky, Hymes).
+2. **Grammar** has 4 components: phonological, semantic, syntactic and morphological.
+3. L1 acquisition theories: imitation (Skinner), innatism/LAD (Chomsky), cognitive development (Piaget) and structured input/motherese (Snow).
+4. L2 acquisition theories: behaviourism (Skinner), cognitivism (Piaget), monitor model with 5 hypotheses (Krashen) and constructivism (Piaget).
+5. L1/L2 differences: negative transfer, awareness of the process, artificial setting, less time/exposure, different motivation, different input.
+6. L1/L2 similarities: cognitive processes, similar errors, same skills, inductive grammar, model repetition, natural order.
+7. Teaching implications: motivate (affective filter), respect the silent period, imitation phases, comprehensible input (i+1), linguistic reflection, learning to learn, errors as positive evidence.
 
-## Desarrollo
+## Content
 
-### 2. Lingüística y aprendizaje de lenguas
+### 2. Linguistics and language learning
 
-**Lingüística:** estudio del lenguaje como sistema de comunicación humana.
-**Lingüística aplicada:** rama del s. XX que estudia la adquisición y aplica el conocimiento a la enseñanza.
+**Linguistics:** the study of language as a system of human communication.
+**Applied linguistics:** a 20th-century branch that studies acquisition and applies knowledge to teaching.
 
-#### 2.1 Gramática y lenguaje
+#### 2.1 Grammar and language
 
-4 componentes:
-1. **Fonológico/fonético:** sistema de sonidos. Qué es y qué no es un sonido en la lengua, secuencias aceptables, relaciones entre sonidos.
-2. **Semántico:** estudio del significado. No equivale a gramaticalidad (oraciones agramaticales pueden ser significativas).
-3. **Sintáctico:** reglas para formar y transformar estructuras. 4 unidades: cláusula, frase, palabra, morfema.
-4. **Morfológico:** estructura de las palabras (prefijos, sufijos).
+4 components:
+1. **Phonological/phonetic:** sound system. What is and is not a sound in the language, acceptable sequences, relationships between sounds.
+2. **Semantic:** study of meaning. Not equivalent to grammaticality (ungrammatical sentences can still be meaningful).
+3. **Syntactic:** rules for forming and transforming structures. 4 units: clause, phrase, word, morpheme.
+4. **Morphological:** word structure (prefixes, suffixes).
 
-### 3. Teorías de adquisición
+### 3. Acquisition theories
 
-#### 3.1 Adquisición de L1
+#### 3.1 L1 acquisition
 
-| Teoría | Autor | Idea clave |
-|--------|-------|------------|
-| **Imitación** | Skinner | Copiar + refuerzo/corrección. No explica formas como "goed" |
-| **Innatismo** | Chomsky | LAD (Language Acquisition Device) innato + período crítico |
-| **Desarrollo cognitivo** | Piaget | Vinculada al desarrollo intelectual, prototipos mentales |
-| **Input estructurado (Motherese)** | Snow | Los adultos adaptan su lenguaje: simple, claro, expresivo |
+| Theory | Author | Key idea |
+|--------|--------|----------|
+| **Imitation** | Skinner | Copy + reinforcement/correction. Does not explain forms like "goed" |
+| **Innatism** | Chomsky | Innate LAD (Language Acquisition Device) + critical period |
+| **Cognitive development** | Piaget | Linked to intellectual development, mental prototypes |
+| **Structured input (Motherese)** | Snow | Adults adapt their language: simple, clear, expressive |
 
-#### 3.2 Adquisición de L2
+#### 3.2 L2 acquisition
 
-| Teoría | Autor | Idea clave |
-|--------|-------|------------|
-| **Conductismo** | Skinner | Imitación y refuerzo, hábitos, drills contextualizados → Audio-Lingual Method |
-| **Cognitivismo** | Piaget | Procesos mentales activos, prototipos, comparación prototypical/peripheral |
-| **Modelo Monitor** | Krashen | 5 hipótesis (ver abajo) |
-| **Constructivismo** | Piaget | Aprender a aprender, input comprensible y relevante, conocimiento previo |
+| Theory | Author | Key idea |
+|--------|--------|----------|
+| **Behaviourism** | Skinner | Imitation and reinforcement, habits, contextualised drills → Audio-Lingual Method |
+| **Cognitivism** | Piaget | Active mental processes, prototypes, prototypical/peripheral comparison |
+| **Monitor Model** | Krashen | 5 hypotheses (see below) |
+| **Constructivism** | Piaget | Learning to learn, comprehensible and relevant input, prior knowledge |
 
-**Modelo Monitor de Krashen — 5 hipótesis:**
-1. **Adquisición-aprendizaje:** adquisición (subconsciente, fluidez) vs. aprendizaje (consciente, conocimiento). Solo lo adquirido lleva a la comunicación fluida.
-2. **Orden natural:** la gramática se adquiere en un orden independiente del orden de enseñanza (de lo simple a lo complejo).
-3. **Monitor:** el conocimiento consciente corrige antes de hablar.
-4. **Filtro afectivo:** barrera imaginaria que bloquea el input si el alumno está tenso, enfadado o aburrido.
-5. **Input:** debe ser comprensible y justo por encima del nivel actual (i+1).
+**Krashen's Monitor Model — 5 hypotheses:**
+1. **Acquisition-learning:** acquisition (subconscious, fluency) vs. learning (conscious, knowledge). Only what is acquired leads to fluent communication.
+2. **Natural order:** grammar is acquired in an order independent of teaching sequence (from simple to complex).
+3. **Monitor:** conscious knowledge corrects output before speaking.
+4. **Affective filter:** imaginary barrier that blocks input if the learner is tense, angry or bored.
+5. **Input:** must be comprehensible and just above the current level (i+1).
 
-### 4. Diferencias y similitudes L1/L2
+### 4. L1/L2 differences and similarities
 
-**Diferencias:**
-1. **Transferencia negativa:** la L1 influye en la producción (orden de palabras, estructuras, fonología)
-2. **Consciencia:** L2 es proceso consciente; L1 es generalmente inconsciente
-3. **Situación artificial:** L2 en el aula vs. L1 en diversidad de contextos
-4. **Menos tiempo y oportunidades** de exposición y práctica
-5. **Motivación diferente:** ya conocen una lengua, menor necesidad percibida
-6. **Input diferente:** padres vs. profesores
+**Differences:**
+1. **Negative transfer:** L1 influences production (word order, structures, phonology)
+2. **Awareness:** L2 is a conscious process; L1 is generally unconscious
+3. **Artificial setting:** L2 in the classroom vs. L1 in a variety of contexts
+4. **Less time and fewer opportunities** for exposure and practice
+5. **Different motivation:** learners already know one language, lower perceived need
+6. **Different input:** parents vs. teachers
 
-**Similitudes:**
-1. Ambos son **procesos cognitivos** (capacidad innata)
-2. **Errores similares** (evidencia positiva del aprendizaje — Chomsky)
-3. Mismas **4 destrezas** (listening, speaking, reading, writing)
-4. **Gramática inductiva** al inicio
-5. **Repetición del modelo** (padres/profesor)
-6. **Orden natural** (de lo simple a lo complejo)
+**Similarities:**
+1. Both are **cognitive processes** (innate capacity)
+2. **Similar errors** (positive evidence of learning — Chomsky)
+3. Same **4 skills** (listening, speaking, reading, writing)
+4. **Inductive grammar** at the beginning
+5. **Model repetition** (parents/teacher)
+6. **Natural order** (from simple to complex)
 
-**Implicaciones para la enseñanza:**
-1. **Motivar** y crear ambiente positivo (filtro afectivo bajo — Krashen)
-2. Respetar el **período de silencio** del alumno
-3. Incluir fases de **imitación y repetición** (conductismo)
-4. Input **comprensible** y justo por encima del nivel (i+1 — Krashen)
-5. Permitir **reflexión lingüística** (cognitivismo — Piaget)
-6. Enseñar estrategias de **aprender a aprender** (constructivismo)
-7. Ver los **errores como algo natural** y positivo (Chomsky)
+**Teaching implications:**
+1. **Motivate** and create a positive atmosphere (low affective filter — Krashen)
+2. Respect the learner's **silent period**
+3. Include **imitation and repetition** phases (behaviourism)
+4. **Comprehensible** input just above the current level (i+1 — Krashen)
+5. Allow **linguistic reflection** (cognitivism — Piaget)
+6. Teach **learning-to-learn** strategies (constructivism)
+7. View **errors as natural** and positive (Chomsky)
 
-## Para el examen
+## Exam preparation
 
-**P: ¿Cuáles son las 5 hipótesis del modelo monitor de Krashen?**
-R: Adquisición-aprendizaje, orden natural, monitor, filtro afectivo e input (i+1).
+**Q: What are the 5 hypotheses of Krashen's monitor model?**
+A: Acquisition-learning, natural order, monitor, affective filter and input (i+1).
 
-**P: ¿Qué es el LAD de Chomsky?**
-R: Language Acquisition Device: dispositivo innato en el cerebro con principios universales de todas las lenguas. Se activa con muestras de lengua natural durante el período crítico.
+**Q: What is Chomsky's LAD?**
+A: Language Acquisition Device: an innate device in the brain containing universal principles of all languages. It is activated by exposure to natural language samples during the critical period.
 
-**P: Nombra 3 diferencias y 3 similitudes entre la adquisición de L1 y L2.**
-R: Diferencias: transferencia negativa, consciencia del proceso, situación artificial. Similitudes: procesos cognitivos, errores similares, orden natural de adquisición.
+**Q: Name 3 differences and 3 similarities between L1 and L2 acquisition.**
+A: Differences: negative transfer, awareness of the process, artificial setting. Similarities: cognitive processes, similar errors, natural order of acquisition.
 
-**P: ¿Cuáles son los 4 componentes de la gramática?**
-R: Fonológico (sonidos), semántico (significado), sintáctico (estructuras) y morfológico (estructura de palabras).
+**Q: What are the 4 components of grammar?**
+A: Phonological (sounds), semantic (meaning), syntactic (structures) and morphological (word structure).
 
-## Conecta con
+## Connects with
 
-- [[tema-1-la-lengua-como-comunicacion]] — Chomsky, Hymes, competencia comunicativa
-- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — CLT, Krashen filtro afectivo
-- [[tema-3-destrezas-linguisticas]] — las 4 destrezas como objetivo compartido L1/L2
+- [[tema-1-la-lengua-como-comunicacion]] — Chomsky, Hymes, communicative competence
+- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — CLT, Krashen's affective filter
+- [[tema-3-destrezas-linguisticas]] — the 4 skills as a shared L1/L2 goal

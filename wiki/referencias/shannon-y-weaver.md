@@ -1,14 +1,14 @@
 ---
-tags: [autores, comunicación, modelo-lineal]
+tags: [authors, communication, linear-model]
 sources: [TOPIC 1revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Shannon y Weaver
+# Shannon and Weaver
 
-Creadores del **modelo matemático de la comunicación** (modelo lineal). Elementos: emisor → medio de transmisión (con ruido/distorsión) → receptor.
+Creators of the **mathematical model of communication** (linear model). Elements: sender -> transmission medium (with noise/distortion) -> receiver.
 
-## Aparece en
+## Appears in
 
-- [[tema-1-la-lengua-como-comunicacion]] — modelos de comunicación
+- [[tema-1-la-lengua-como-comunicacion]] — communication models

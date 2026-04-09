@@ -1,92 +1,92 @@
 ---
-tags: [metodología, técnicas, competencia-comunicativa, principios-metodológicos]
+tags: [methodology, techniques, communicative-competence, methodological-principles]
 sources: [TOPIC 14revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Tema 14 — Métodos y técnicas enfocados a la adquisición de competencias comunicativas. Fundamentos metodológicos específicos de la enseñanza de inglés.
+# Topic 14 — Methods and techniques focused on the acquisition of communicative competences. Specific methodological foundations for English language teaching.
 
-**Legislación clave:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
-**Conceptos clave:** [[enfoques-y-métodos-FLT]], [[CLT]], [[competencia-comunicativa]]
+**Key legislation:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
+**Key concepts:** [[FLT-approaches-and-methods]], [[CLT]], [[communicative-competence]]
 
-## Síntesis
+## Summary
 
-1. **Anthony** distingue 3 niveles: approach (teoría), method (cómo enseñar), technique (procedimiento en el aula). **Richards y Rodgers** revisan: approach + design + procedure.
-2. Los métodos para la competencia comunicativa: CLT, Natural Approach (Krashen/Terrell), TBLT, CLIL.
-3. **Técnicas comunicativas:** pair/group work, actividades funcionales comunicativas (problem-solving) y de interacción social (role-plays, debates) — Littlewood.
-4. **Principios metodológicos generales:** Piaget (etapa operaciones concretas), Vygotsky (ZPD), Bruner (scaffolding), Gardner (inteligencias múltiples), Ausubel (aprendizaje significativo).
-5. **Principios específicos de inglés:** enfoque comunicativo, centrado en el alumno, equilibrio de 4 destrezas (oral primero), motivación, input comprensible, ambiente positivo, errores como parte del proceso.
+1. **Anthony** distinguishes 3 levels: approach (theory), method (how to teach), technique (classroom procedure). **Richards and Rodgers** revised this: approach + design + procedure.
+2. Methods for communicative competence: CLT, Natural Approach (Krashen/Terrell), TBLT, CLIL.
+3. **Communicative techniques:** pair/group work, functional communicative activities (problem-solving) and social interaction activities (role-plays, debates) — Littlewood.
+4. **General methodological principles:** Piaget (concrete operations stage), Vygotsky (ZPD), Bruner (scaffolding), Gardner (multiple intelligences), Ausubel (meaningful learning).
+5. **English-specific principles:** communicative approach, learner-centred, balance of 4 skills (oral first), motivation, comprehensible input, positive atmosphere, errors as part of the process.
 
-## Desarrollo
+## Development
 
 ### 2.1 Approach, method, technique (Anthony)
 
-- **Approach:** teoría sobre naturaleza del lenguaje (estructural, funcional, interaccional) y su aprendizaje (orientado al proceso o a las condiciones)
-- **Method:** qué, cuándo y cómo enseñar + roles de profesor, alumno y materiales
-- **Technique:** procedimiento concreto en el aula
+- **Approach:** theory about the nature of language (structural, functional, interactional) and its learning (process-oriented or condition-oriented)
+- **Method:** what, when and how to teach + roles of teacher, learner and materials
+- **Technique:** concrete classroom procedure
 
-**Richards y Rodgers (1986)** — modelo revisado:
-- Approach + Design (objetivos, syllabus, roles) + Procedure (lo que ocurre en el aula)
+**Richards and Rodgers (1986)** — revised model:
+- Approach + Design (objectives, syllabus, roles) + Procedure (what happens in the classroom)
 
-### 2.2 Métodos para la competencia comunicativa
+### 2.2 Methods for communicative competence
 
-(Ver [[tema-13-historia-didactica-lenguas-extranjeras]] para lista completa de métodos)
+(See [[tema-13-historia-didactica-lenguas-extranjeras]] for a complete list of methods)
 
-- **CLT** (Richards y Rodgers): comunicación real, pair/group work, role-plays, fluencia + precisión
-- **Natural Approach** (Krashen/Terrell): Monitor Model, comprensión antes que producción, input i+1, filtro afectivo bajo
-- **TBLT:** tareas como unidad central, significado sobre forma
-- **CLIL:** contenido + lengua integrados, colegios bilingües
+- **CLT** (Richards and Rodgers): real communication, pair/group work, role-plays, fluency + accuracy
+- **Natural Approach** (Krashen/Terrell): Monitor Model, comprehension before production, input i+1, low affective filter
+- **TBLT:** tasks as the central unit, meaning over form
+- **CLIL:** content + language integrated, bilingual schools
 
-### 2.3 Técnicas comunicativas
+### 2.3 Communicative techniques
 
-**Agrupamientos:** pair work y group work → aumentan tiempo de habla, promueven autonomía, cooperación, negociación.
+**Groupings:** pair work and group work → increase talking time, promote autonomy, cooperation, negotiation.
 
-**Actividades comunicativas (Harmer):** deseo de comunicar, propósito, contenido sobre forma, variedad lingüística, sin intervención del profesor, sin control de materiales.
+**Communicative activities (Harmer):** desire to communicate, purpose, content over form, linguistic variety, no teacher intervention, no material control.
 
-**Littlewood — 2 tipos:**
-- **Funcionales comunicativas:** problem-solving (descubrir diferencias, secuenciar imágenes)
-- **De interacción social:** role-plays, debates, discusiones
+**Littlewood — 2 types:**
+- **Functional communicative:** problem-solving (finding differences, sequencing images)
+- **Social interaction:** role-plays, debates, discussions
 
-### 3. Principios metodológicos
+### 3. Methodological principles
 
-#### Generales
+#### General
 
-| Principio | Autor | Aplicación |
-|-----------|-------|------------|
-| **Etapa operaciones concretas** | Piaget | Niños piensan lógicamente, egocentrismo disminuye |
-| **ZPD** | Vygotsky | Tareas difíciles posibles con ayuda del adulto/par |
-| **Scaffolding** | Bruner | Apoyo temporal del profesor/pares |
-| **Inteligencias múltiples** | Gardner | Actividades variadas para diferentes estilos |
-| **Aprendizaje significativo** | Ausubel | Conectar nuevo conocimiento con previo |
+| Principle | Author | Application |
+|-----------|--------|-------------|
+| **Concrete operations stage** | Piaget | Children think logically, egocentrism diminishes |
+| **ZPD** | Vygotsky | Difficult tasks possible with adult/peer support |
+| **Scaffolding** | Bruner | Temporary support from teacher/peers |
+| **Multiple intelligences** | Gardner | Varied activities for different styles |
+| **Meaningful learning** | Ausubel | Connect new knowledge with prior knowledge |
 
-#### Específicos de inglés
+#### English-specific
 
-- **Enfoque comunicativo** centrado en el alumno (Learner Centred)
-- **Cognitivo-Constructivista:** Chomsky + Piaget + Vygotsky. Errores = parte natural del desarrollo
-- **Equilibrio e integración de las 4 destrezas** (oral precede escrito)
-- **Motivación:** juegos, canciones, chants, historias, drama, TIC
-- **Metodología activa y contextualizada**
-- **Input comprensible** (Krashen i+1)
-- **Ambiente positivo:** errores permitidos, riesgos valorados
-- **Actividades cortas, motivadoras y variadas** para diferentes estilos
+- **Communicative approach** centred on the learner (Learner Centred)
+- **Cognitive-Constructivist:** Chomsky + Piaget + Vygotsky. Errors = natural part of development
+- **Balance and integration of the 4 skills** (oral precedes written)
+- **Motivation:** games, songs, chants, stories, drama, ICT
+- **Active and contextualised methodology**
+- **Comprehensible input** (Krashen i+1)
+- **Positive atmosphere:** errors permitted, risk-taking valued
+- **Short, motivating and varied activities** for different styles
 
-## Para el examen
+## For the exam
 
-**P: ¿Cuáles son los 3 niveles de Anthony?**
-R: Approach (teoría), method (cómo enseñar) y technique (procedimiento en el aula).
+**Q: What are Anthony's 3 levels?**
+A: Approach (theory), method (how to teach) and technique (classroom procedure).
 
-**P: ¿Qué revisión hicieron Richards y Rodgers?**
-R: Reorganizaron en: approach + design (objetivos, syllabus, roles) + procedure (lo que pasa en el aula).
+**Q: What revision did Richards and Rodgers make?**
+A: They reorganised into: approach + design (objectives, syllabus, roles) + procedure (what happens in the classroom).
 
-**P: ¿Cuáles son los 2 tipos de actividades comunicativas de Littlewood?**
-R: Funcionales comunicativas (problem-solving) y de interacción social (role-plays, debates).
+**Q: What are Littlewood's 2 types of communicative activities?**
+A: Functional communicative (problem-solving) and social interaction (role-plays, debates).
 
-**P: Nombra 5 principios metodológicos generales y sus autores.**
-R: Piaget (operaciones concretas), Vygotsky (ZPD), Bruner (scaffolding), Gardner (inteligencias múltiples), Ausubel (aprendizaje significativo).
+**Q: Name 5 general methodological principles and their authors.**
+A: Piaget (concrete operations), Vygotsky (ZPD), Bruner (scaffolding), Gardner (multiple intelligences), Ausubel (meaningful learning).
 
-## Conecta con
+## Connects with
 
-- [[tema-13-historia-didactica-lenguas-extranjeras]] — evolución histórica de enfoques y métodos
-- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — CLT y TPR en detalle
-- [[tema-6-linguistica-y-adquisicion]] — modelo monitor de Krashen
+- [[tema-13-historia-didactica-lenguas-extranjeras]] — historical evolution of approaches and methods
+- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — CLT and TPR in detail
+- [[tema-6-linguistica-y-adquisicion]] — Krashen's Monitor Model

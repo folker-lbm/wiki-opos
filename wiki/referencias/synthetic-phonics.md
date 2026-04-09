@@ -1,5 +1,5 @@
 ---
-tags: [concepto, lectura, fonética, metodología]
+tags: [concept, reading, phonetics, methodology]
 sources: [TOPIC 3revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
@@ -7,22 +7,22 @@ updated: 2026-04-09
 
 # Synthetic Phonics
 
-Método para enseñar a leer en inglés usado en Reino Unido, EEUU y otros países anglófonos.
+A method for teaching reading in English used in the UK, the USA, and other English-speaking countries.
 
-## Funcionamiento
+## How it works
 
-Los fonemas asociados a grafemas se pronuncian de forma aislada y luego se mezclan (**blending**).
+Phonemes associated with graphemes are pronounced in isolation and then blended (**blending**).
 
-Ejemplo: "shop" → "sh" + "o" + "p" → /ʃɒp/
+Example: "shop" -> "sh" + "o" + "p" -> /shop/
 
-## Métodos populares
+## Popular methods
 
-- **Jolly Phonics:** incluye canciones, actividades y fichas. Se puede empezar desde preescolar.
+- **Jolly Phonics:** includes songs, activities, and worksheets. Can be started from preschool.
 
-## En escritura
+## In writing
 
-Las tareas de escritura reflejan el trabajo de phonics con palabras fáciles de segmentar. Los alumnos memorizan las **tricky words** (palabras con ortografía irregular).
+Writing tasks reflect phonics work with easy-to-segment words. Learners memorise **tricky words** (words with irregular spelling).
 
-## Aparece en
+## Appears in
 
-- [[tema-3-destrezas-linguisticas]] — enseñanza de la lectura
+- [[tema-3-destrezas-linguisticas]] — teaching reading

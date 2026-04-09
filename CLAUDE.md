@@ -82,7 +82,8 @@ markdown, convertidos desde Word. Cada archivo es un tema numerado.
 
 ## Reglas importantes
 - Nunca modifiques los archivos en raw/ — son los apuntes originales
-- El lenguaje de la wiki es español, igual que el temario
+- El lenguaje de la wiki es inglés — tanto las páginas compiladas como las flashcards deben estar en inglés
+- Los apuntes originales en raw/ pueden estar en cualquier idioma
 - Las respuestas deben ser concisas — está estudiando, no leyendo
 - Cuando cites legislación, hazlo con precisión (número y año)
 - Si algo no está en los apuntes, dilo claramente — no inventes

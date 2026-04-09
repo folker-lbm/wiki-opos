@@ -1,29 +1,29 @@
 ---
-tags: [concepto, krashen, adquisición, metodología]
+tags: [concept, krashen, acquisition, methodology]
 sources: [TOPIC 6revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Modelo Monitor (Krashen)
+# Krashen's Monitor Model
 
-Teoría de adquisición de L2 de Stephen Krashen. La más influyente en FLT.
+Stephen Krashen's theory of L2 acquisition. The most influential in FLT.
 
-## 5 hipótesis
+## 5 hypotheses
 
-1. **Adquisición-aprendizaje:** adquisición (subconsciente → fluidez) vs. aprendizaje (consciente → conocimiento). Solo lo adquirido lleva a comunicación fluida.
-2. **Orden natural:** la gramática se adquiere de lo simple a lo complejo, independiente del orden de enseñanza.
-3. **Monitor:** el conocimiento consciente corrige antes de producir.
-4. **Filtro afectivo:** barrera que bloquea el input si el alumno está tenso/aburrido. Crear ambiente relajado.
-5. **Input (i+1):** debe ser comprensible y justo por encima del nivel actual.
+1. **Acquisition-Learning:** acquisition (subconscious -> fluency) vs. learning (conscious -> knowledge). Only what is acquired leads to fluent communication.
+2. **Natural Order:** grammar is acquired from simple to complex, regardless of the teaching order.
+3. **Monitor:** conscious knowledge corrects output before production.
+4. **Affective Filter:** a barrier that blocks input if the learner is tense/bored. Create a relaxed atmosphere.
+5. **Input (i+1):** input must be comprehensible and just above the current level.
 
-## Implicaciones
+## Implications
 
-- Motivar y crear ambiente positivo
-- Respetar el período de silencio
-- Proporcionar input comprensible (i+1)
+- Motivate and create a positive atmosphere
+- Respect the silent period
+- Provide comprehensible input (i+1)
 
-## Aparece en
+## Appears in
 
 - [[tema-6-linguistica-y-adquisicion]]
-- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — filtro afectivo en CLT
+- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — affective filter in CLT

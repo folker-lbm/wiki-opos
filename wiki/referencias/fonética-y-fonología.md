@@ -1,31 +1,31 @@
 ---
-tags: [concepto, lingüística, fonética, fonología, lenguaje-oral]
+tags: [concept, linguistics, phonetics, phonology, spoken-language]
 sources: [TOPIC 1revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Fonética y fonología
+# Phonetics and phonology
 
-Dos ciencias que estudian los sonidos del habla.
+Two sciences that study the sounds of speech.
 
-## Fonética
+## Phonetics
 
-Estudia los **fonemas**: unidades mínimas de sonido capaces de crear diferencia de significado (bat vs. cat).
+Studies **phonemes**: minimal units of sound capable of creating a difference in meaning (bat vs. cat).
 
-- **Fonema:** unidad abstracta de sonido ("en la mente")
-- **Fono:** realización concreta de un fonema ("en la boca"), se escribe entre corchetes [ ]
-- **Alófono:** conjunto de fonos que son variantes de un mismo fonema
+- **Phoneme:** abstract unit of sound ("in the mind")
+- **Phone:** concrete realisation of a phoneme ("in the mouth"), written in square brackets [ ]
+- **Allophone:** set of phones that are variants of the same phoneme
 
-## Fonología
+## Phonology
 
-Estudia el **aspecto abstracto** de los sonidos en una lengua.
+Studies the **abstract aspect** of sounds in a language.
 
-## Herramientas de análisis
+## Analytical tools
 
-- **Par mínimo:** dos palabras idénticas excepto un fonema en la misma posición (pat/bat)
-- **Conjunto mínimo:** grupo de palabras diferenciadas por un fonema en la misma posición
+- **Minimal pair:** two words that are identical except for one phoneme in the same position (pat/bat)
+- **Minimal set:** a group of words differentiated by one phoneme in the same position
 
-## Aparece en
+## Appears in
 
 - [[tema-1-la-lengua-como-comunicacion]]

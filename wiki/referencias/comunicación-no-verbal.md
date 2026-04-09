@@ -1,28 +1,28 @@
 ---
-tags: [concepto, comunicación, paralingüística, kinésica]
+tags: [concept, communication, paralinguistics, kinesics]
 sources: [TOPIC 2revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Comunicación no verbal
+# Non-verbal communication
 
-Comunicación que no involucra el lenguaje verbal. Incluye dispositivos paralingüísticos esenciales para una comunicación efectiva.
+Communication that does not involve verbal language. Includes paralinguistic devices essential for effective communication.
 
-## Tipos (según la semiótica)
+## Types (according to semiotics)
 
-- **Visual:** escritura, lengua de signos, kinésica (gestos)
-- **Táctil:** Braille, códigos secretos, proxémica
-- **Olfativo y gustativo**
+- **Visual:** writing, sign language, kinesics (gestures)
+- **Tactile:** Braille, secret codes, proxemics
+- **Olfactory and gustatory**
 
-## Dispositivos paralingüísticos
+## Paralinguistic devices
 
-Gestos, expresión facial, contacto visual, postura, etc. Son **culturalmente condicionados**: una misma señal puede significar cosas distintas en culturas diferentes.
+Gestures, facial expression, eye contact, posture, etc. They are **culturally conditioned**: the same signal can mean different things in different cultures.
 
-## En la enseñanza
+## In teaching
 
-Una persona comunicativamente competente selecciona tanto lenguaje verbal como no verbal según la situación. El [[TPR]] es el método que más integra la comunicación no verbal en la clase de lengua extranjera.
+A communicatively competent person selects both verbal and non-verbal language according to the situation. [[TPR]] is the method that most integrates non-verbal communication in the foreign language classroom.
 
-## Aparece en
+## Appears in
 
 - [[tema-2-comunicacion-en-clase-de-lengua-extranjera]]

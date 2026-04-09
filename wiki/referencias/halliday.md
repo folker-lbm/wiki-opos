@@ -1,5 +1,5 @@
 ---
-tags: [autor, lingüística, funcionalismo]
+tags: [author, linguistics, functionalism]
 sources: [TOPIC 1revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
@@ -7,21 +7,21 @@ updated: 2026-04-09
 
 # M.A.K. Halliday
 
-Lingüista funcionalista. Autor de *Spoken and Written Language* (1989).
+Functional linguist. Author of *Spoken and Written Language* (1989).
 
-## 3 macrofunciones del lenguaje
+## 3 macrofunctions of language
 
-1. **Ideacional:** organizar la percepción del mundo
-2. **Interpersonal:** iniciar y mantener relaciones personales
-3. **Textual:** crear discurso adecuado a la situación
+1. **Ideational:** to organise the perception of the world
+2. **Interpersonal:** to initiate and maintain personal relationships
+3. **Textual:** to create discourse appropriate to the situation
 
-## Contexto de situación
+## Context of situation
 
-Define tres variables que determinan los significados:
-1. **Field of Discourse:** tema de la acción social
-2. **Mode of Discourse:** canal o medio
-3. **Tenor of Discourse:** participantes, estatus y roles
+Defines three variables that determine meanings:
+1. **Field of Discourse:** the topic of social action
+2. **Mode of Discourse:** the channel or medium
+3. **Tenor of Discourse:** the participants, status, and roles
 
-## Aparece en
+## Appears in
 
-- [[tema-1-la-lengua-como-comunicacion]] — funciones del lenguaje y contexto de situación
+- [[tema-1-la-lengua-como-comunicacion]] — functions of language and context of situation

@@ -1,5 +1,5 @@
 ---
-tags: [autor, metodología, comunicación]
+tags: [author, methodology, communication]
 sources: [TOPIC 2revisado.md, TOPIC 3revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
@@ -7,22 +7,22 @@ updated: 2026-04-09
 
 # Jeremy Harmer
 
-Autor de referencia en enseñanza de lenguas. Resumió la naturaleza de la comunicación en dos condiciones esenciales:
+Key reference author in language teaching. Summarised the nature of communication in two essential conditions:
 
-1. El **hablante** quiere hablar, tiene un propósito comunicativo y selecciona el lenguaje más apropiado
-2. El **oyente** quiere escuchar, le interesa el propósito y procesa variedad de lenguaje
+1. The **speaker** wants to speak, has a communicative purpose, and selects the most appropriate language
+2. The **listener** wants to listen, is interested in the purpose, and processes a variety of language
 
-Estas condiciones son la base para diseñar actividades verdaderamente comunicativas en el aula.
+These conditions are the basis for designing truly communicative classroom activities.
 
-## Destrezas del oyente (listening)
+## Listener skills (listening)
 
-Divide las destrezas en:
-- **Macro skills:** predecir, extraer información específica y general (gist)
-- **Micro skills:** inferir opinión y actitud, deducir significado del contexto, reconocer marcadores discursivos
+Divides skills into:
+- **Macro skills:** predicting, extracting specific and general information (gist)
+- **Micro skills:** inferring opinion and attitude, deducing meaning from context, recognising discourse markers
 
-También defiende que para que el listening funcione, hay que crear **expectativas** (purposefulness) en los alumnos.
+He also argues that for listening to work, **expectations** (purposefulness) must be created in learners.
 
-## Aparece en
+## Appears in
 
 - [[tema-2-comunicacion-en-clase-de-lengua-extranjera]]
-- [[tema-3-destrezas-linguisticas]] — macro/micro skills de listening
+- [[tema-3-destrezas-linguisticas]] — macro/micro listening skills

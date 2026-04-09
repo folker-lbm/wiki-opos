@@ -1,34 +1,34 @@
 ---
-tags: [concepto, lingüística, competencia, enseñanza]
+tags: [concept, linguistics, competence, teaching]
 sources: [TOPIC 1revisado.md, TOPIC 2revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Competencia comunicativa
+# Communicative competence
 
-Concepto central en la enseñanza de lenguas extranjeras. Define la capacidad de usar el lenguaje de forma efectiva y apropiada en contextos reales de comunicación.
+Central concept in foreign language teaching. Defines the ability to use language effectively and appropriately in real communication contexts.
 
-## Evolución del concepto
+## Evolution of the concept
 
-1. **Chomsky** — Competencia lingüística: conocimiento subconsciente de las reglas gramaticales de la lengua materna.
-2. **Hymes** — Amplía con las **reglas de uso**: no basta con hacer oraciones correctas, hay que saber cuándo, dónde y con quién usarlas. Define 4 rasgos: potencial sistemático, adecuación, viabilidad y ocurrencia.
-3. **Canale y Swain** — Adaptan el modelo para la enseñanza. Referencia del MCER.
-4. **RD 157/2022** — Establece 4 subcompetencias:
-   - **Gramatical:** aplicar unidades lingüísticas según las reglas
-   - **Discursiva:** usar tipos de discurso de forma efectiva
-   - **Estratégica:** ajustar, reparar fallos, compensar lagunas
-   - **Sociolingüística y sociocultural:** adecuar al contexto social y cultural
+1. **Chomsky** — Linguistic competence: subconscious knowledge of the grammatical rules of one's mother tongue.
+2. **Hymes** — Expanded it with **rules of use**: it is not enough to produce correct sentences; one must know when, where, and with whom to use them. Defined 4 features: systematic potential, appropriacy, feasibility, and occurrence.
+3. **Canale and Swain** — Adapted the model for teaching. Key reference for the CEFR.
+4. **RD 157/2022** — Establishes 4 sub-competences:
+   - **Grammatical:** apply linguistic units according to rules
+   - **Discursive:** use types of discourse effectively
+   - **Strategic:** adjust, repair errors, compensate for gaps
+   - **Sociolinguistic and sociocultural:** adapt to the social and cultural context
 
-## En el currículo
+## In the curriculum
 
-El RD 157/2022 y el Decreto 61/2022 incluyen la comunicación como bloque de conocimientos básicos en el área de Lengua Extranjera. Es uno de los objetivos principales de la etapa de Primaria.
+RD 157/2022 and Decreto 61/2022 include communication as a block of core knowledge in the Foreign Language area. It is one of the main objectives of the Primary stage.
 
-## En la enseñanza
+## In teaching
 
-Es el objetivo principal del [[CLT]] (Communicative Language Teaching). Las actividades deben ser interactivas, auténticas, contextualizadas y en un ambiente relajado (Krashen — Affective Filter Hypothesis).
+It is the main objective of [[CLT]] (Communicative Language Teaching). Activities should be interactive, authentic, contextualised, and carried out in a relaxed atmosphere (Krashen — Affective Filter Hypothesis).
 
-## Aparece en
+## Appears in
 
 - [[tema-1-la-lengua-como-comunicacion]]
 - [[tema-2-comunicacion-en-clase-de-lengua-extranjera]]

@@ -1,5 +1,5 @@
 ---
-tags: [autor, TPR, metodología]
+tags: [author, TPR, methodology]
 sources: [TOPIC 2revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
@@ -7,8 +7,8 @@ updated: 2026-04-09
 
 # James Asher
 
-Psicólogo. Desarrollador del [[TPR]] (Total Physical Response). Defiende que el lenguaje se internaliza mejor como chunks completos que como ítems léxicos aislados, y que la gramática y el léxico se pueden enseñar mediante el uso hábil del imperativo.
+Psychologist. Developer of [[TPR]] (Total Physical Response). He argues that language is better internalised as whole chunks rather than isolated lexical items, and that grammar and vocabulary can be taught through the skilful use of the imperative.
 
-## Aparece en
+## Appears in
 
 - [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — TPR

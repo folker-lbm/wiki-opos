@@ -1,33 +1,33 @@
 ---
-tags: [concepto, cultura, competencia, enseñanza]
+tags: [concept, culture, competence, teaching]
 sources: [TOPIC 4revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Competencia cultural
+# Cultural competence
 
-Conocimiento de las convenciones, costumbres, creencias y sistema de valores de otro país. Es parte de la [[competencia-comunicativa]] (subcompetencia sociolingüística y sociocultural).
+Knowledge of the conventions, customs, beliefs, and value system of another country. It is part of [[communicative-competence]] (sociolinguistic and sociocultural sub-competence).
 
-## Enseñanza
+## Teaching
 
-- Lengua y cultura son inseparables
-- **Straub:** primero hacer conscientes a los alumnos de su propia cultura, luego comparar
-- Los materiales deben incluir aspectos de la cultura meta: geografía, economía, deportes, TV, música
+- Language and culture are inseparable
+- **Straub:** first make learners aware of their own culture, then compare
+- Materials should include aspects of the target culture: geography, economy, sports, TV, music
 
-## 4 enfoques
+## 4 approaches
 
-1. **Interculturalidad:** relacionar cultura extranjera con la propia
-2. **Proceso interpersonal:** significado depende del contexto sociocultural
-3. **Cultura como diferencia:** diferencias no solo por nacionalidad
-4. **Cruzar fronteras disciplinares:** vincular con antropología, sociología
+1. **Interculturality:** relate the foreign culture to one's own
+2. **Interpersonal process:** meaning depends on the sociocultural context
+3. **Culture as difference:** differences are not only based on nationality
+4. **Crossing disciplinary boundaries:** link with anthropology, sociology
 
-## Actividades en Primaria
+## Activities in Primary
 
-- **Sociales:** cortesía, sistema educativo, comida, moneda
-- **Culturales:** festivales, música, monumentos, deportes
-- **Geográficos:** países anglófonos, mapas, clima
+- **Social:** politeness, education system, food, currency
+- **Cultural:** festivals, music, monuments, sports
+- **Geographical:** English-speaking countries, maps, climate
 
-## Aparece en
+## Appears in
 
 - [[tema-4-lenguas-extranjeras-comunicacion-y-cultura]]

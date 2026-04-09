@@ -1,38 +1,38 @@
 ---
-tags: [concepto, metodología, enfoques, métodos, FLT]
+tags: [concept, methodology, approaches, methods, FLT]
 sources: [TOPIC 13revisado.md, TOPIC 14revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Enfoques y métodos en FLT
+# FLT approaches and methods
 
-## Enfoque vs. Método vs. Técnica (Anthony)
+## Approach vs. Method vs. Technique (Anthony)
 
-- **Approach:** teoría sobre naturaleza del lenguaje y su aprendizaje
-- **Method:** cómo enseñar (qué, cuándo, cómo, roles)
-- **Technique:** procedimiento concreto en el aula
+- **Approach:** theory about the nature of language and how it is learned
+- **Method:** how to teach (what, when, how, roles)
+- **Technique:** specific classroom procedure
 
-**Richards y Rodgers (1986):** approach + design + procedure
+**Richards and Rodgers (1986):** approach + design + procedure
 
-## 6 enfoques principales
+## 6 main approaches
 
-1. **Tradicional** (s. XVIII): gramática, traducción, literatura
-2. **Estructural-Situacional** (1920-30s): conductismo, hábitos, drills
-3. **Cognitivo-Constructivista** (1960s): Chomsky + Piaget + Vygotsky
-4. **Humanista:** factores emocionales, Suggestopedia, Silent Way
-5. **Natural/Comprensión:** Krashen/Terrell, Monitor Model
-6. **Comunicativo** (1970s): Hymes, Wilkins, CLT
+1. **Traditional** (18th c.): grammar, translation, literature
+2. **Structural-Situational** (1920-30s): behaviourism, habits, drills
+3. **Cognitive-Constructivist** (1960s): Chomsky + Piaget + Vygotsky
+4. **Humanistic:** emotional factors, Suggestopedia, Silent Way
+5. **Natural/Comprehension:** Krashen/Terrell, Monitor Model
+6. **Communicative** (1970s): Hymes, Wilkins, CLT
 
-## Enfoques comunicativos recientes
+## Recent communicative approaches
 
-TBLT, CLIL, CBLT, CLL (Kagan), Enfoque Orientado a la Acción (MCER)
+TBLT, CLIL, CBLT, CLL (Kagan), Action-Oriented Approach (CEFR)
 
-## Enfoque ecléctico
+## Eclectic approach
 
-Combinar elementos de diferentes métodos según contexto y necesidades. La mayoría de profesores lo prefiere.
+Combining elements from different methods according to context and needs. Most teachers prefer this.
 
-## Aparece en
+## Appears in
 
 - [[tema-13-historia-didactica-lenguas-extranjeras]]
 - [[tema-14-metodos-y-tecnicas-competencia-comunicativa]]

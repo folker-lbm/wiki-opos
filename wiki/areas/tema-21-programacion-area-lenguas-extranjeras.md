@@ -1,121 +1,121 @@
 ---
-tags: [programación, syllabus, unidades-didácticas, secuenciación, evaluación, metodología]
+tags: [programming, syllabus, teaching-units, sequencing, assessment, methodology]
 sources: [TOPIC 21revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Tema 21 — La programación del área de lenguas extranjeras: unidades de programación. Criterios para la secuencia y temporización de contenidos y objetivos. Selección de la metodología a emplear en las actividades de aprendizaje y evaluación.
+# Topic 21 — Programming the foreign languages area: programming units. Criteria for sequencing and timing of contents and objectives. Selection of methodology for learning and assessment activities.
 
-**Legislación clave:** LOMLOE (LO 3/2020), RD 157/2022, Decree 61/2022, Order EFP/678/2023, Decreto 64/2025
-**Conceptos clave:** [[niveles-concreción-curricular]], [[competencia-comunicativa]], [[UDL]]
+**Key legislation:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022, Order EFP/678/2023, Decreto 64/2025
+**Key concepts:** [[curriculum-specification-levels]], [[communicative-competence]], [[UDL]]
 
-## Síntesis
+## Summary
 
-1. La programación requiere **niveles de concreción curricular**: RD 157/2022 (estatal) → Decreto 61/2022 (Madrid) → PEC del centro → syllabus → unidades didácticas.
-2. Un **syllabus** incluye: justificación, objetivos/competencias, contenidos, metodología, secuencia/temporización, evaluación, recursos, diferenciación.
-3. Las **unidades didácticas** (4-8 sesiones) incluyen: título/temporización, objetivos, contenidos, competencias, metodología, evaluación, recursos, diferenciación.
-4. **Criterios de secuenciación:** complejidad gradual, currículo espiral, progresión lógica (familiar→nuevo, concreto→abstracto, receptivo→productivo), prerrequisitos/scaffolding, necesidades del alumno, integración de destrezas, interdisciplinariedad, alineación evaluativa.
-5. **Criterios de temporización:** planificación anual/trimestral, duración de lecciones, ritmo, tiempo buffer, distribución de evaluaciones, unidades equilibradas, tiempo de consolidación.
-6. **Metodología:** PPP (Presentation-Practice-Production), gamificación, TIC, ELP (European Language Portfolio), warm-up/cool-down.
-7. **Evaluación:** continua, formativa, competencial. Inicial + formativa (auto/co/heteroevaluación) + final. Rúbricas alineadas con criterios del Decreto 61/2022.
+1. Programming requires **curriculum specification levels**: RD 157/2022 (national) → Decreto 61/2022 (Madrid) → school PEC → syllabus → teaching units.
+2. A **syllabus** includes: rationale, objectives/competences, contents, methodology, sequencing/timing, assessment, resources, differentiation.
+3. **Teaching units** (4-8 sessions) include: title/timing, objectives, contents, competences, methodology, assessment, resources, differentiation.
+4. **Sequencing criteria:** gradual complexity, spiral curriculum, logical progression (familiar→new, concrete→abstract, receptive→productive), prerequisites/scaffolding, learner needs, skills integration, interdisciplinarity, assessment alignment.
+5. **Timing criteria:** annual/termly planning, lesson duration, pace, buffer time, assessment distribution, balanced units, consolidation time.
+6. **Methodology:** PPP (Presentation-Practice-Production), gamification, ICT, ELP (European Language Portfolio), warm-up/cool-down.
+7. **Assessment:** continuous, formative, competence-based. Initial + formative (self/peer/teacher assessment) + final. Rubrics aligned with Decreto 61/2022 criteria.
 
-## Desarrollo
+## Development
 
-### 2. Planificación: syllabus y unidades
+### 2. Planning: syllabus and units
 
-#### Componentes del syllabus
+#### Syllabus components
 
-1. **Justificación (Rationale):** por qué se enseña inglés así, conexión con LOMLOE y educación plurilingüe
-2. **Objetivos y competencias:** derivados del currículo oficial, adaptados al contexto. 7 competencias clave (lingüística, plurilingüe, digital, aprender a aprender, social/cívica, iniciativa, conciencia cultural)
-3. **Contenidos:** listening/speaking, reading/writing, gramática/vocabulario, competencia intercultural, estrategias plurilingües. Secuenciación progresiva
-4. **Metodología:** TBL, PBL, CLIL, aprendizaje cooperativo, estrategias de inclusión
-5. **Secuencia y temporización:** distribución de contenidos a lo largo del año
-6. **Evaluación:** formativa y sumativa, instrumentos y criterios
-7. **Recursos y materiales:** libros, herramientas digitales, audiovisuales
-8. **Diferenciación e inclusión:** grupos mixtos, NEE, estilos de aprendizaje
+1. **Rationale:** why English is taught this way, connection with LOMLOE and plurilingual education
+2. **Objectives and competences:** derived from the official curriculum, adapted to context. 7 key competences (linguistic, plurilingual, digital, learning to learn, social/civic, initiative, cultural awareness)
+3. **Contents:** listening/speaking, reading/writing, grammar/vocabulary, intercultural competence, plurilingual strategies. Progressive sequencing
+4. **Methodology:** TBL, PBL, CLIL, cooperative learning, inclusion strategies
+5. **Sequencing and timing:** distribution of contents throughout the year
+6. **Assessment:** formative and summative, instruments and criteria
+7. **Resources and materials:** textbooks, digital tools, audiovisuals
+8. **Differentiation and inclusion:** mixed-ability groups, SEN, learning styles
 
-#### Unidades didácticas
+#### Teaching units
 
-Cada unidad (4-8 sesiones) incluye:
-- Título/tema y temporización
-- Objetivos (qué deben saber, hacer, sentir al final)
-- Contenidos (conocimientos, destrezas, actitudes)
-- Competencias y su secuencia
-- Metodología por sesión
-- Tareas de evaluación (formativa + sumativa final)
-- Recursos y materiales
-- Diferenciación/adaptación
-- Reflexión y seguimiento
+Each unit (4-8 sessions) includes:
+- Title/topic and timing
+- Objectives (what learners should know, do, feel by the end)
+- Contents (knowledge, skills, attitudes)
+- Competences and their sequencing
+- Methodology per session
+- Assessment tasks (formative + final summative)
+- Resources and materials
+- Differentiation/adaptation
+- Reflection and monitoring
 
-### 3. Criterios de secuenciación y temporización
+### 3. Sequencing and timing criteria
 
-**Secuenciación:**
-- **Complejidad gradual:** de funciones simples a complejas
-- **Currículo espiral:** revisitar ítems con mayor dificultad y profundidad
-- **Progresión lógica:** familiar → nuevo; concreto → abstracto; receptivo → productivo
-- **Prerrequisitos y scaffolding:** asegurar vocabulario/gramática previos
-- **Necesidades del alumno:** nivel, motivación, intereses, contexto cultural
-- **Integración de destrezas:** cada unidad combina las 4 destrezas
-- **Interdisciplinariedad:** competencias transversales (digital, sostenibilidad, cívica)
-- **Alineación evaluativa:** coherencia entre lo enseñado y lo evaluado
+**Sequencing:**
+- **Gradual complexity:** from simple to complex functions
+- **Spiral curriculum:** revisit items with greater difficulty and depth
+- **Logical progression:** familiar → new; concrete → abstract; receptive → productive
+- **Prerequisites and scaffolding:** ensure prior vocabulary/grammar
+- **Learner needs:** level, motivation, interests, cultural context
+- **Skills integration:** each unit combines the 4 skills
+- **Interdisciplinarity:** cross-curricular competences (digital, sustainability, civic)
+- **Assessment alignment:** coherence between what is taught and what is assessed
 
-**Temporización:**
-- **Planificación anual/trimestral:** nº de unidades, duración, distribución
-- **Duración y frecuencia de sesiones**
-- **Ritmo:** evitar precipitarse, tiempo para consolidación
-- **Tiempo buffer:** imprevistos, cierres, semanas de proyectos
-- **Distribución de evaluaciones:** formativas a lo largo del año, sumativas en puntos clave
-- **Unidades equilibradas:** 3-4 sesiones (revisión) a 8-10 (proyectos)
-- **Bloques de revisión y consolidación**
+**Timing:**
+- **Annual/termly planning:** number of units, duration, distribution
+- **Session duration and frequency**
+- **Pace:** avoid rushing, time for consolidation
+- **Buffer time:** contingencies, closures, project weeks
+- **Assessment distribution:** formative throughout the year, summative at key points
+- **Balanced units:** 3-4 sessions (revision) to 8-10 (projects)
+- **Revision and consolidation blocks**
 
-### 4. Metodología
+### 4. Methodology
 
-**Principios fundamentales:**
-- Comunicación como objetivo → inglés como lengua de instrucción
-- **Task-based approach** (LOMLOE): tareas reales o simuladas
-- Etapas de desarrollo cognitivo (Piaget, Vygotsky ZPD, scaffolding)
-- **Gardner:** inteligencias múltiples → actividades variadas
-- **Krashen:** filtro afectivo bajo → ambiente positivo
-- **Ausubel:** aprendizaje significativo → conectar con conocimiento previo
-- **UDL:** múltiples formas de participación, representación, expresión
-- **ODS:** sostenibilidad, igualdad, diversidad cultural
+**Core principles:**
+- Communication as objective → English as language of instruction
+- **Task-based approach** (LOMLOE): real or simulated tasks
+- Cognitive development stages (Piaget, Vygotsky ZPD, scaffolding)
+- **Gardner:** multiple intelligences → varied activities
+- **Krashen:** low affective filter → positive atmosphere
+- **Ausubel:** meaningful learning → connect with prior knowledge
+- **UDL:** multiple means of engagement, representation, expression
+- **SDGs:** sustainability, equality, cultural diversity
 
-**Estructura de sesión:**
-- **Warm-up:** activar conocimiento previo, crear clima positivo (canciones, juegos, adivinanzas)
+**Session structure:**
+- **Warm-up:** activate prior knowledge, create positive atmosphere (songs, games, riddles)
 - **PPP:** Presentation → Practice → Production
-- **Cool-down:** reflexión, consolidación, preparar siguiente sesión
+- **Cool-down:** reflection, consolidation, prepare next session
 
-**Gamificación:** puntos, niveles, recompensas, retos. Herramientas: Kahoot!, Quizizz. Desarrolla cooperación, resiliencia, pensamiento crítico.
+**Gamification:** points, levels, rewards, challenges. Tools: Kahoot!, Quizizz. Develops cooperation, resilience, critical thinking.
 
-**ELP (European Language Portfolio):** 3 funciones: pedagógica (reflexión, metas), informativa (visión de competencias vs MCER), reporting (registro de logros).
+**ELP (European Language Portfolio):** 3 functions: pedagogical (reflection, goals), informative (competences vs CEFR), reporting (record of achievements).
 
-**TIC:** Decreto 64/2025. Aulas virtuales, apps, proyectos online. Uso pedagógico, ético y responsable.
+**ICT:** Decreto 64/2025. Virtual classrooms, apps, online projects. Pedagogical, ethical and responsible use.
 
-### 4.7 Evaluación
+### 4.7 Assessment
 
-- **Continua, formativa y competencial** (LOMLOE, Order EFP/678/2023)
-- **Inicial:** conocimientos previos, intereses, dificultades
-- **Formativa:** autoevaluación (metacognición), coevaluación (aprendizaje cooperativo), evaluación del profesor (observación, feedback)
-- **Final:** grado de logro de resultados y competencias
-- **Rúbricas:** alineadas con criterios de Decreto 61/2022. Expectativas explícitas, transparencia, consistencia
+- **Continuous, formative and competence-based** (LOMLOE, Order EFP/678/2023)
+- **Initial:** prior knowledge, interests, difficulties
+- **Formative:** self-assessment (metacognition), peer assessment (cooperative learning), teacher assessment (observation, feedback)
+- **Final:** degree of achievement of outcomes and competences
+- **Rubrics:** aligned with Decreto 61/2022 criteria. Explicit expectations, transparency, consistency
 
-## Para el examen
+## For the exam
 
-**P: ¿Qué componentes tiene un syllabus de inglés en Primaria?**
-R: Justificación, objetivos/competencias, contenidos, metodología, secuencia/temporización, evaluación, recursos, diferenciación e inclusión.
+**Q: What components does a Primary English syllabus have?**
+A: Rationale, objectives/competences, contents, methodology, sequencing/timing, assessment, resources, differentiation and inclusion.
 
-**P: Nombra 4 criterios de secuenciación de contenidos.**
-R: Complejidad gradual, currículo espiral, progresión lógica (receptivo→productivo), integración de destrezas.
+**Q: Name 4 content sequencing criteria.**
+A: Gradual complexity, spiral curriculum, logical progression (receptive→productive), skills integration.
 
-**P: ¿Qué es el ELP y cuáles son sus 3 funciones?**
-R: European Language Portfolio. Funciones: pedagógica (reflexión/metas), informativa (competencias vs MCER), reporting (registro de logros).
+**Q: What is the ELP and what are its 3 functions?**
+A: European Language Portfolio. Functions: pedagogical (reflection/goals), informative (competences vs CEFR), reporting (record of achievements).
 
-**P: ¿Cuál es la estructura recomendada de una sesión de inglés?**
-R: Warm-up (activar, motivar) → PPP (Presentation-Practice-Production) → Cool-down (reflexión, consolidación).
+**Q: What is the recommended structure for an English lesson?**
+A: Warm-up (activate, motivate) → PPP (Presentation-Practice-Production) → Cool-down (reflection, consolidation).
 
-## Conecta con
+## Connects with
 
-- [[tema-20-area-lenguas-extranjeras-curriculo]] — marco curricular y PEC
-- [[tema-14-metodos-y-tecnicas-competencia-comunicativa]] — principios metodológicos
-- [[tema-7-audicion-y-produccion-oral]] — PPP en detalle para speaking
+- [[tema-20-area-lenguas-extranjeras-curriculo]] — curricular framework and PEC
+- [[tema-14-metodos-y-tecnicas-competencia-comunicativa]] — methodological principles
+- [[tema-7-audicion-y-produccion-oral]] — PPP in detail for speaking

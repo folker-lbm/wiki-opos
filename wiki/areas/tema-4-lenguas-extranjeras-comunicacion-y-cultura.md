@@ -1,104 +1,104 @@
 ---
-tags: [lengua-extranjera, comunicación, cultura, lingua-franca, diversidad-lingüística]
+tags: [foreign-language, communication, culture, lingua-franca, linguistic-diversity]
 sources: [TOPIC 4revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Tema 4 — Valoración del conocimiento de las lenguas extranjeras como instrumento de comunicación entre las personas y los pueblos. Interés por la diversidad lingüística a través del conocimiento de una nueva lengua y su cultura.
+# Topic 4 — Valuing Knowledge of Foreign Languages as a Tool for Communication Between People and Nations. Interest in Linguistic Diversity Through Knowledge of a New Language and Its Culture.
 
-**Legislación clave:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
-**Conceptos clave:** [[lingua-franca]], [[competencia-cultural]], [[competencia-comunicativa]]
+**Key legislation:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
+**Key concepts:** [[lingua-franca]], [[cultural-competence]], [[communicative-competence]]
 
-## Síntesis
+## Summary
 
-1. Existen entre 3.000 y 4.000 lenguas en el mundo; la barrera lingüística se supera con: traducción, lengua artificial, lingua franca o enseñanza de lenguas extranjeras (FLT).
-2. El inglés es lingua franca por 4 razones: hablado por muchos, dispersión geográfica, poder político-económico de UK/EEUU, y uso extensivo en ciencia y cultura.
-3. Enseñar una lengua extranjera se justifica por: comunicación internacional y desarrollo social/personal (formativo, social, cultural, lingüístico).
-4. Crystal defiende que la FLT no es un lujo sino una necesidad: promueve comprensión, tolerancia y respeto.
-5. Lengua y cultura son inseparables: la competencia cultural es parte de la [[competencia-comunicativa]].
-6. Straub: lo primero es hacer conscientes a los alumnos de su propia cultura antes de comparar con la cultura meta.
-7. La interculturalidad implica: poner culturas en relación, enseñar cultura como proceso interpersonal, como diferencia, y cruzar fronteras disciplinares.
-8. Hay que distinguir entre realidad cultural e imaginación cultural (estereotipos vs. realidad).
+1. There are between 3,000 and 4,000 languages in the world; the language barrier is overcome through: translation, artificial language, lingua franca or foreign language teaching (FLT).
+2. English is a lingua franca for 4 reasons: spoken by many, geographical spread, political-economic power of UK/USA, and extensive use in science and culture.
+3. Teaching a foreign language is justified by: international communication and social/personal development (formative, social, cultural, linguistic).
+4. Crystal argues that FLT is not a luxury but a necessity: it promotes understanding, tolerance and respect.
+5. Language and culture are inseparable: cultural competence is part of [[communicative-competence]].
+6. Straub: the first step is making students aware of their own culture before comparing it with the target culture.
+7. Interculturality involves: putting cultures in relation, teaching culture as an interpersonal process, as difference, and crossing disciplinary boundaries.
+8. One must distinguish between cultural reality and cultural imagination (stereotypes vs. reality).
 
-## Desarrollo
+## Development
 
-### 2. La barrera lingüística
+### 2. The Language Barrier
 
-4 formas de superarla:
-1. **Traducción/interpretación:** la más habitual, pero la equivalencia exacta es imposible
-2. **Lengua artificial:** poco realista (ej. Esperanto, de Zamenhof)
-3. **Lingua franca:** la opción más realista para muchos
-4. **Promover la FLT:** la mejor opción, defendida por el Consejo de Europa
+4 ways to overcome it:
+1. **Translation/interpretation:** the most common, but exact equivalence is impossible
+2. **Artificial language:** unrealistic (e.g. Esperanto, by Zamenhof)
+3. **Lingua franca:** the most realistic option for many
+4. **Promoting FLT:** the best option, advocated by the Council of Europe
 
-#### 2.1 Inglés como lingua franca
+#### 2.1 English as a Lingua Franca
 
-4 condiciones:
-1. Hablado por más de 300 millones de nativos, en los 5 continentes
-2. Dispersión geográfica enorme
-3. Poder político-económico: expansión del Imperio Británico (s. XVIII-XIX) + influencia de EEUU (s. XX)
-4. Uso extensivo en ciencia, música, arte y cultura
+4 conditions:
+1. Spoken by more than 300 million native speakers, across all 5 continents
+2. Enormous geographical spread
+3. Political-economic power: expansion of the British Empire (18th-19th c.) + influence of the USA (20th c.)
+4. Extensive use in science, music, art and culture
 
-Lengua oficial de aviación internacional, OTAN, ONU. La lengua extranjera más estudiada del mundo.
+Official language of international aviation, NATO, UN. The most studied foreign language in the world.
 
-Rasgos que facilitan su aprendizaje: vocabulario cosmopolita, orden sintáctico claro, pocos afijos.
+Features that facilitate learning: cosmopolitan vocabulary, clear syntactic order, few affixes.
 
-### 3. ¿Por qué enseñar una lengua extranjera?
+### 3. Why Teach a Foreign Language?
 
-**1. Comunicación internacional:** dominar lenguas da acceso a niveles superiores de la escala socioeconómica.
+**1. International communication:** mastering languages gives access to higher levels of the socioeconomic scale.
 
-**2. Desarrollo social y personal:**
-- **Formativo:** contribuye al desarrollo de la personalidad y la capacidad de observación
-- **Social:** comunicación interpersonal, respeto, tolerancia, comprensión mutua, trabajo en grupo
-- **Cultural:** conocer otras culturas abre el mundo, prepara para la multiculturalidad
-- **Lingüístico:** orientado al uso práctico, objetivos alcanzables, prioridad oral sobre escrito
+**2. Social and personal development:**
+- **Formative:** contributes to personality development and observational ability
+- **Social:** interpersonal communication, respect, tolerance, mutual understanding, group work
+- **Cultural:** knowing other cultures opens up the world, prepares for multiculturalism
+- **Linguistic:** oriented towards practical use, achievable objectives, oral priority over written
 
-**Crystal — 3 razones:**
-1. La FLT es una necesidad, no un lujo, en un mundo internacional
-2. Promueve comprensión, tolerancia y respeto
-3. El comercio internacional depende cada vez más de la FLT
+**Crystal — 3 reasons:**
+1. FLT is a necessity, not a luxury, in an international world
+2. It promotes understanding, tolerance and respect
+3. International trade increasingly depends on FLT
 
-### 4. Enseñar lengua y cultura
+### 4. Teaching Language and Culture
 
-La **competencia cultural** = conocimiento de convenciones, costumbres, creencias y sistema de valores de otro país. Es parte de la [[competencia-comunicativa]].
+**Cultural competence** = knowledge of conventions, customs, beliefs and the value system of another country. It is part of [[communicative-competence]].
 
-**Straub:** primero hay que hacer conscientes a los alumnos de **su propia cultura** (valores, expectativas, tradiciones) para poder reflexionar sobre las de otros con objetividad.
+**Straub:** first, students must be made aware of **their own culture** (values, expectations, traditions) so they can reflect on others with intellectual objectivity.
 
-#### 4.1 Actividades culturales en el aula
+#### 4.1 Cultural Activities in the Classroom
 
-**Aspectos sociales:** fórmulas de cortesía, sistema educativo británico/americano, comida y horarios, moneda, nombres propios.
-- Actividades: entrevistas online a nativos, pen friends, role-plays
+**Social aspects:** politeness formulae, the British/American education system, food and mealtimes, currency, proper names.
+- Activities: online interviews with native speakers, pen friends, role-plays
 
-**Aspectos culturales:** festivales, música, monumentos, historia, literatura, deportes.
-- Actividades: realia, películas, canciones (Lyrics Training), rimas, historias, celebrar Halloween/Christmas, recetas
+**Cultural aspects:** festivals, music, monuments, history, literature, sports.
+- Activities: realia, films, songs (Lyrics Training), rhymes, stories, celebrating Halloween/Christmas, recipes
 
-**Aspectos geográficos:** países anglófonos, mapas, ciudades, clima, población, coexistencia de culturas.
+**Geographical aspects:** English-speaking countries, maps, cities, climate, population, coexistence of cultures.
 
-#### 4.2 Realidad cultural vs. imaginación cultural
+#### 4.2 Cultural Reality vs. Cultural Imagination
 
-4 enfoques para enseñar cultura:
-1. **Interculturalidad:** relacionar la cultura extranjera con la propia
-2. **Proceso interpersonal:** el significado depende del contexto sociocultural
-3. **Cultura como diferencia:** las diferencias no dependen solo de la nacionalidad (edad, sexo, clase, acento)
-4. **Cruzar fronteras disciplinares:** vincular con antropología, sociología, no solo gramática
+4 approaches to teaching culture:
+1. **Interculturality:** relating the foreign culture to one's own
+2. **Interpersonal process:** meaning depends on the sociocultural context
+3. **Culture as difference:** differences do not depend solely on nationality (age, sex, class, accent)
+4. **Crossing disciplinary boundaries:** linking with anthropology, sociology, not just grammar
 
-Distinguir **mito y realidad** → no existen culturas superiores ni inferiores.
+Distinguishing **myth and reality** → no cultures are superior or inferior.
 
-## Para el examen
+## For the Exam
 
-**P: ¿Cuáles son las 4 formas de superar la barrera lingüística?**
-R: Traducción/interpretación, lengua artificial, lingua franca y promover la FLT.
+**Q: What are the 4 ways to overcome the language barrier?**
+A: Translation/interpretation, artificial language, lingua franca and promoting FLT.
 
-**P: ¿Por qué el inglés es lingua franca? Cita las 4 condiciones.**
-R: 1) Hablado por muchos (300M+ nativos). 2) Dispersión geográfica enorme. 3) Poder político-económico de UK/EEUU. 4) Uso extensivo en ciencia y cultura.
+**Q: Why is English a lingua franca? Name the 4 conditions.**
+A: 1) Spoken by many (300M+ native speakers). 2) Enormous geographical spread. 3) Political-economic power of UK/USA. 4) Extensive use in science and culture.
 
-**P: ¿Qué defiende Straub sobre la enseñanza de la cultura?**
-R: Que primero hay que hacer conscientes a los alumnos de su propia cultura para poder reflexionar sobre otras con objetividad intelectual.
+**Q: What does Straub argue about teaching culture?**
+A: That students must first be made aware of their own culture so they can reflect on others with intellectual objectivity.
 
-**P: ¿Cuáles son los 4 enfoques para enseñar cultura según el tema?**
-R: Interculturalidad, proceso interpersonal, cultura como diferencia, y cruzar fronteras disciplinares.
+**Q: What are the 4 approaches to teaching culture according to the topic?**
+A: Interculturality, interpersonal process, culture as difference, and crossing disciplinary boundaries.
 
-## Conecta con
+## Connects With
 
-- [[tema-1-la-lengua-como-comunicacion]] — concepto de lenguaje y comunicación
-- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — competencia comunicativa y sociocultural
+- [[tema-1-la-lengua-como-comunicacion]] — concept of language and communication
+- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — communicative and sociocultural competence

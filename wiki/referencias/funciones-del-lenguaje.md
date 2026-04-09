@@ -1,29 +1,29 @@
 ---
-tags: [concepto, lingüística, funciones]
+tags: [concept, linguistics, functions]
 sources: [TOPIC 1revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Funciones del lenguaje
+# Functions of language
 
-Los diferentes propósitos para los que los seres humanos usan el lenguaje en la comunicación.
+The different purposes for which human beings use language in communication.
 
-## Jacobson — 6 funciones
+## Jacobson — 6 functions
 
-1. **Referencial:** comunicar ideas
-2. **Expresiva:** reflejar la actitud del hablante
-3. **Fática:** función social del lenguaje
-4. **Poética:** placer en el sonido y la forma
-5. **Performativa:** realizar un acto al decir algo (ej. bautizar)
-6. **Metalingüística:** usar el lenguaje para hablar del lenguaje
+1. **Referential:** to communicate ideas
+2. **Expressive:** to reflect the speaker's attitude
+3. **Phatic:** social function of language
+4. **Poetic:** pleasure in sound and form
+5. **Performative:** to perform an act by saying something (e.g. christening)
+6. **Metalinguistic:** to use language to talk about language
 
-## Halliday — 3 macrofunciones
+## Halliday — 3 macrofunctions
 
-1. **Ideacional:** organizar la percepción del mundo
-2. **Interpersonal:** iniciar y mantener relaciones personales
-3. **Textual:** crear discurso adecuado a la situación
+1. **Ideational:** to organise the perception of the world
+2. **Interpersonal:** to initiate and maintain personal relationships
+3. **Textual:** to create discourse appropriate to the situation
 
-## Aparece en
+## Appears in
 
 - [[tema-1-la-lengua-como-comunicacion]]

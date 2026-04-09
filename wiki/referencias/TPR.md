@@ -1,5 +1,5 @@
 ---
-tags: [metodología, TPR, comunicación-no-verbal, enseñanza]
+tags: [methodology, TPR, non-verbal-communication, teaching]
 sources: [TOPIC 2revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
@@ -7,33 +7,33 @@ updated: 2026-04-09
 
 # Total Physical Response (TPR)
 
-Método de enseñanza de lenguas desarrollado por **James Asher**. Coordina habla y acción, dirigido al hemisferio derecho del cerebro.
+A language teaching method developed by **James Asher**. Coordinates speech and action, targeting the right hemisphere of the brain.
 
-## Características
+## Characteristics
 
-1. La comprensión precede a las destrezas productivas
-2. La producción oral se retrasa hasta afianzar la comprensión
-3. Las destrezas de escucha y movimiento se transfieren a otras
-4. Significado sobre forma
-5. Minimizar el estrés del aprendizaje
+1. Comprehension precedes productive skills
+2. Oral production is delayed until comprehension is consolidated
+3. Listening and movement skills transfer to other skills
+4. Meaning over form
+5. Minimise learning stress
 
-## Principios clave
+## Key principles
 
-- El lenguaje se internaliza como **chunks completos**, no ítems aislados
-- Uso del **imperativo** para enseñar gramática y léxico
-- Nivel objetivo: **principiantes**
+- Language is internalised as **whole chunks**, not isolated items
+- Use of the **imperative** to teach grammar and vocabulary
+- Target level: **beginners**
 
-## Actividades
+## Activities
 
 1. **Listening training:** storytelling, vocabulary action cards
-2. **Producción:** recontar historias con movimientos, role-play
-3. **Lectura/escritura:** crear historias con comandos (Simon's Class Adventure)
+2. **Production:** retelling stories with movements, role-play
+3. **Reading/writing:** creating stories with commands (Simon's Class Adventure)
 
 ## Roles
 
-- **Profesor:** director de escena, modela, presenta, corrige sin estrés
-- **Alumno:** oyente y ejecutor, habla cuando está listo
+- **Teacher:** stage director, models, presents, corrects without stress
+- **Learner:** listener and performer, speaks when ready
 
-## Aparece en
+## Appears in
 
 - [[tema-2-comunicacion-en-clase-de-lengua-extranjera]]

@@ -1,38 +1,38 @@
 ---
-tags: [flashcards, tema-21, programación, syllabus, evaluación]
+tags: [flashcards, topic-21, programming, syllabus, assessment]
 sources: [TOPIC 21revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Flashcards — Tema 21
+# Flashcards — Topic 21
 
-## Tarjeta 1
-**Pregunta:** ¿Qué componentes tiene un syllabus de inglés en Primaria?
-**Respuesta:** Justificación, objetivos/competencias, contenidos, metodología, secuencia/temporización, evaluación, recursos, diferenciación e inclusión.
-**Tema:** [[tema-21-programacion-area-lenguas-extranjeras]]
+## Card 1
+**Question:** What components does a Primary English syllabus have?
+**Answer:** Rationale, objectives/competences, contents, methodology, sequencing/timing, assessment, resources, differentiation and inclusion.
+**Topic:** [[tema-21-programacion-area-lenguas-extranjeras]]
 
-## Tarjeta 2
-**Pregunta:** Nombra 4 criterios de secuenciación de contenidos.
-**Respuesta:** 1) Complejidad gradual. 2) Currículo espiral (revisitar con mayor profundidad). 3) Progresión lógica (receptivo→productivo). 4) Integración de destrezas en cada unidad.
-**Tema:** [[tema-21-programacion-area-lenguas-extranjeras]]
+## Card 2
+**Question:** Name 4 content sequencing criteria.
+**Answer:** 1) Gradual complexity. 2) Spiral curriculum (revisit with greater depth). 3) Logical progression (receptive→productive). 4) Skills integration in each unit.
+**Topic:** [[tema-21-programacion-area-lenguas-extranjeras]]
 
-## Tarjeta 3
-**Pregunta:** ¿Qué es el ELP y cuáles son sus 3 funciones?
-**Respuesta:** European Language Portfolio (Consejo de Europa). Funciones: pedagógica (reflexión, metas), informativa (competencias vs MCER), reporting (registro de logros).
-**Tema:** [[tema-21-programacion-area-lenguas-extranjeras]]
+## Card 3
+**Question:** What is the ELP and what are its 3 functions?
+**Answer:** European Language Portfolio (Council of Europe). Functions: pedagogical (reflection, goals), informative (competences vs CEFR), reporting (record of achievements).
+**Topic:** [[tema-21-programacion-area-lenguas-extranjeras]]
 
-## Tarjeta 4
-**Pregunta:** ¿Cuál es la estructura recomendada de una sesión de inglés?
-**Respuesta:** Warm-up (activar, motivar) → PPP (Presentation-Practice-Production) → Cool-down (reflexión, consolidación).
-**Tema:** [[tema-21-programacion-area-lenguas-extranjeras]]
+## Card 4
+**Question:** What is the recommended structure for an English lesson?
+**Answer:** Warm-up (activate, motivate) → PPP (Presentation-Practice-Production) → Cool-down (reflection, consolidation).
+**Topic:** [[tema-21-programacion-area-lenguas-extranjeras]]
 
-## Tarjeta 5
-**Pregunta:** ¿Qué elementos debe incluir una unidad didáctica?
-**Respuesta:** Título/temporización, objetivos, contenidos, competencias, metodología, evaluación (formativa + sumativa), recursos, diferenciación y reflexión/seguimiento.
-**Tema:** [[tema-21-programacion-area-lenguas-extranjeras]]
+## Card 5
+**Question:** What elements should a teaching unit include?
+**Answer:** Title/timing, objectives, contents, competences, methodology, assessment (formative + summative), resources, differentiation and reflection/monitoring.
+**Topic:** [[tema-21-programacion-area-lenguas-extranjeras]]
 
-## Tarjeta 6
-**Pregunta:** ¿Qué criterios de temporización hay que considerar?
-**Respuesta:** Planificación anual/trimestral, duración de sesiones, ritmo (no precipitarse), tiempo buffer, distribución de evaluaciones, unidades equilibradas, bloques de consolidación.
-**Tema:** [[tema-21-programacion-area-lenguas-extranjeras]]
+## Card 6
+**Question:** What timing criteria should be considered?
+**Answer:** Annual/termly planning, session duration, pace (avoid rushing), buffer time, assessment distribution, balanced units, consolidation blocks.
+**Topic:** [[tema-21-programacion-area-lenguas-extranjeras]]

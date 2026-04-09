@@ -1,30 +1,30 @@
 ---
-tags: [concepto, adquisición, L1, L2, teorías]
+tags: [concept, acquisition, L1, L2, theories]
 sources: [TOPIC 6revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Teorías de adquisición de lenguas
+# Language acquisition theories
 
-## Adquisición de L1
+## L1 acquisition
 
-| Teoría | Autor | Idea clave |
-|--------|-------|------------|
-| Imitación | **Skinner** | Copiar + refuerzo. No explica "goed" |
-| Innatismo | **Chomsky** | LAD innato + período crítico |
-| Desarrollo cognitivo | **Piaget** | Prototipos mentales, desarrollo intelectual |
-| Motherese | **Snow** | Adultos adaptan lenguaje: simple, claro, expresivo |
+| Theory | Author | Key idea |
+|--------|--------|----------|
+| Imitation | **Skinner** | Copy + reinforcement. Does not explain "goed" |
+| Innatism | **Chomsky** | Innate LAD + critical period |
+| Cognitive development | **Piaget** | Mental prototypes, intellectual development |
+| Motherese | **Snow** | Adults adapt language: simple, clear, expressive |
 
-## Adquisición de L2
+## L2 acquisition
 
-| Teoría | Autor | Idea clave |
-|--------|-------|------------|
-| Conductismo | **Skinner** | Imitación, refuerzo, hábitos → Audio-Lingual Method |
-| Cognitivismo | **Piaget** | Procesos mentales activos, prototipos |
-| Modelo Monitor | **Krashen** | 5 hipótesis: adquisición/aprendizaje, orden natural, monitor, filtro afectivo, input (i+1) |
-| Constructivismo | **Piaget** | Aprender a aprender, input comprensible, conocimiento previo |
+| Theory | Author | Key idea |
+|--------|--------|----------|
+| Behaviourism | **Skinner** | Imitation, reinforcement, habits -> Audio-Lingual Method |
+| Cognitivism | **Piaget** | Active mental processes, prototypes |
+| Monitor Model | **Krashen** | 5 hypotheses: acquisition/learning, natural order, monitor, affective filter, input (i+1) |
+| Constructivism | **Piaget** | Learning to learn, comprehensible input, prior knowledge |
 
-## Aparece en
+## Appears in
 
 - [[tema-6-linguistica-y-adquisicion]]

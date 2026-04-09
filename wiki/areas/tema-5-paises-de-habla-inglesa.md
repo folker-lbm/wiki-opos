@@ -1,108 +1,108 @@
 ---
-tags: [cultura, geografía, historia, países-anglófonos, competencia-sociocultural]
+tags: [culture, geography, history, english-speaking-countries, sociocultural-competence]
 sources: [TOPIC 5 5revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Tema 5 — Marco geográfico, histórico y cultural de los países de habla inglesa. Aplicación didáctica de los aspectos más significativos.
+# Topic 5 — Geographical, Historical and Cultural Framework of English-Speaking Countries. Didactic Application of the Most Significant Aspects.
 
-**Legislación clave:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
-**Conceptos clave:** [[competencia-cultural]], [[competencia-comunicativa]], [[lingua-franca]]
+**Key legislation:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022
+**Key concepts:** [[cultural-competence]], [[communicative-competence]], [[lingua-franca]]
 
-## Síntesis
+## Summary
 
-1. La competencia sociolingüística (Canale y Swain, MCER) incluye: marcadores sociales, cortesía, expresiones populares, registros, dialectos y acentos.
-2. El inglés se habla en los 6 continentes por: el Imperio Británico, la globalización, el intercambio científico, los viajes y la cultura popular.
-3. Países clave: UK (Inglaterra, Escocia, Gales, Irlanda del Norte), República de Irlanda, EEUU, Canadá, Australia, Nueva Zelanda.
-4. La Commonwealth agrupa 53 países independientes con raíces en las colonias británicas.
-5. Alptekin cuestiona centrarse exclusivamente en la cultura anglófona; el Decreto 61/2022 incluye otras realidades europeas.
-6. Las actividades culturales integran las 4 destrezas: listening (diálogos cotidianos), reading (folletos, textos), speaking (role-plays, presentaciones), writing (folletos turísticos, emails).
+1. Sociolinguistic competence (Canale and Swain, CEFR) includes: social markers, politeness conventions, popular expressions, register differences, dialects and accents.
+2. English is spoken on all 6 continents due to: the British Empire, globalisation, scientific exchange, travel and popular culture.
+3. Key countries: UK (England, Scotland, Wales, Northern Ireland), Republic of Ireland, USA, Canada, Australia, New Zealand.
+4. The Commonwealth groups 53 independent countries with roots in British colonies.
+5. Alptekin questions focusing exclusively on Anglophone culture; Decreto 61/2022 includes other European realities.
+6. Cultural activities integrate the 4 skills: listening (everyday dialogues), reading (brochures, texts), speaking (role-plays, presentations), writing (tourist brochures, emails).
 
-## Desarrollo
+## Content
 
-### 3. Competencia sociolingüística
+### 3. Sociolinguistic competence
 
-Componente de la [[competencia-comunicativa]] (Canale y Swain, 1980; MCER). Incluye:
-- Marcadores lingüísticos de relaciones sociales
-- Convenciones de cortesía
-- Expresiones de sabiduría popular
-- Diferencias de registro
-- Dialectos y acentos
+A component of [[communicative-competence]] (Canale and Swain, 1980; CEFR). It includes:
+- Linguistic markers of social relationships
+- Politeness conventions
+- Popular wisdom expressions
+- Register differences
+- Dialects and accents
 
-El Decreto 61/2022 incluye la Competencia Plurilingüe y la Competencia de Conciencia y Expresión Cultural entre las competencias clave.
+Decreto 61/2022 includes Plurilingual Competence and Cultural Awareness and Expression Competence among the key competences.
 
-### 4. El mundo del inglés
+### 4. The English-speaking world
 
-#### 4.1 Reino Unido (UK)
-- **Formado por:** Inglaterra, Gales, Escocia e Irlanda del Norte
-- **Capital:** Londres | **Monarca:** Carlos III | **PM:** Keir Starmer
-- **Geografía:** elevación baja (<200m), Lowlands y Highlands, clima suave y lluvioso
-  - Inglaterra: condados (Shires), Midlands industriales, capital Londres
-  - Escocia: Highlands, Central Lowlands, Southern Uplands, capital Edimburgo (lana, turismo, whisky)
-  - Gales: cultura gaélica, agricultura, capital Cardiff
-  - Irlanda del Norte: agrícola, capital Belfast
-- **Historia:** invasiones (romanos s.I, nórdicos s.V, vikingos, normandos 1066 — Guillermo de Normandía). Imperio Británico bajo Victoria (s.XIX). Commonwealth actual. Entrada en la CEE en 1973.
-- **Cultura:** Shakespeare, Shelley, Conan Doyle, Kipling, Roald Dahl, J.K. Rowling, Ken Follet. Beatles, Rolling Stones, Chaplin, Hitchcock.
+#### 4.1 United Kingdom (UK)
+- **Composed of:** England, Wales, Scotland and Northern Ireland
+- **Capital:** London | **Monarch:** Charles III | **PM:** Keir Starmer
+- **Geography:** low elevation (<200m), Lowlands and Highlands, mild and rainy climate
+  - England: counties (Shires), industrial Midlands, capital London
+  - Scotland: Highlands, Central Lowlands, Southern Uplands, capital Edinburgh (wool, tourism, whisky)
+  - Wales: Gaelic culture, agriculture, capital Cardiff
+  - Northern Ireland: agricultural, capital Belfast
+- **History:** invasions (Romans 1st c., Norsemen 5th c., Vikings, Normans 1066 — William of Normandy). British Empire under Victoria (19th c.). Present-day Commonwealth. Joined the EEC in 1973.
+- **Culture:** Shakespeare, Shelley, Conan Doyle, Kipling, Roald Dahl, J.K. Rowling, Ken Follet. Beatles, Rolling Stones, Chaplin, Hitchcock.
 
-#### 4.2 República de Irlanda
-- **Capital:** Dublín | 4 provincias (Connacht, Munster, Leinster, Ulster)
-- **Geografía:** llanuras centrales rodeadas de montañas costeras, río Shannon
-- **Historia:** invasión vikinga (795), normanda, inglesa (s.XII). Independencia en 1921. Problemas con IRA.
-- **Cultura:** James Joyce (*Ulysses*), Jonathan Swift (*Gulliver's Travels*), Oscar Wilde
+#### 4.2 Republic of Ireland
+- **Capital:** Dublin | 4 provinces (Connacht, Munster, Leinster, Ulster)
+- **Geography:** central lowlands surrounded by coastal mountains, River Shannon
+- **History:** Viking invasion (795), Norman invasion, English invasion (12th c.). Independence in 1921. Issues with the IRA.
+- **Culture:** James Joyce (*Ulysses*), Jonathan Swift (*Gulliver's Travels*), Oscar Wilde
 
-#### 4.3 Estados Unidos
-- **Capital:** Washington DC | 50 estados | Presidente: Donald Trump | ~319M habitantes
-- **Geografía:** Atlantic Coast Plain, Western Range, Lowlands. Mississippi (4º río más largo). Mt. McKinley (6194m)
-- **Historia:** colonización británica (1607), independencia (4 julio 1776), George Washington, Lincoln, Guerra Civil. Obama (2008), Trump, Biden, Trump (2025).
-- **Cultura:** Poe, Hemingway, Whitman, Mark Twain. Hollywood. Jazz, blues, country, hip hop.
+#### 4.3 United States
+- **Capital:** Washington DC | 50 states | President: Donald Trump | ~319M inhabitants
+- **Geography:** Atlantic Coast Plain, Western Range, Lowlands. Mississippi (4th longest river). Mt. McKinley (6194m)
+- **History:** British colonisation (1607), independence (4 July 1776), George Washington, Lincoln, Civil War. Obama (2008), Trump, Biden, Trump (2025).
+- **Culture:** Poe, Hemingway, Whitman, Mark Twain. Hollywood. Jazz, blues, country, hip hop.
 
-#### 4.4 Canadá
-- **Capital:** Ottawa | 2º país más grande del mundo | ~36M hab. | Bilingüe (inglés/francés)
-- **Geografía:** bosques boreales, Rocosas, praderas, Grandes Lagos, río St. Lawrence
-- **Historia:** tribus aborígenes, colonias francesas hasta 1763, independencia en 1867
-- **Cultura:** Margaret Atwood (*The Handmaid's Tale*)
+#### 4.4 Canada
+- **Capital:** Ottawa | 2nd largest country in the world | ~36M inhab. | Bilingual (English/French)
+- **Geography:** boreal forests, Rockies, prairies, Great Lakes, St. Lawrence River
+- **History:** Aboriginal tribes, French colonies until 1763, independence in 1867
+- **Culture:** Margaret Atwood (*The Handmaid's Tale*)
 
 #### 4.5 Australia
-- **Capital:** Canberra | 6º país más grande | ~23M hab. | Commonwealth desde 1901
-- **Geografía:** Alps australianos, desiertos, bosques tropicales/templados
-- **Historia:** aborígenes (~50.000 años), descubrimiento europeo s.XVII, colonia penal británica (1788), federación (1901)
-- **Cultura:** Patrick White (Nobel)
+- **Capital:** Canberra | 6th largest country | ~23M inhab. | Commonwealth since 1901
+- **Geography:** Australian Alps, deserts, tropical/temperate forests
+- **History:** Aboriginal peoples (~50,000 years), European discovery 17th c., British penal colony (1788), federation (1901)
+- **Culture:** Patrick White (Nobel Prize)
 
-#### 4.6 Nueva Zelanda
-- **Capital:** monarquía constitucional, Cabeza de Estado Carlos III | ~4.4M hab.
-- **Geografía:** dos islas principales (Norte y Sur), clima suave
-- **Historia:** maoríes (hace ~1000 años), Tratado de Waitangi (1840)
-- **Cultura:** fusión polinesia, asiática y europea. Escenario de *El Señor de los Anillos*
+#### 4.6 New Zealand
+- **Capital:** constitutional monarchy, Head of State Charles III | ~4.4M inhab.
+- **Geography:** two main islands (North and South), mild climate
+- **History:** Maori (arrived ~1000 years ago), Treaty of Waitangi (1840)
+- **Culture:** Polynesian, Asian and European fusion. Filming location for *The Lord of the Rings*
 
-#### 4.7 La Commonwealth
-53 países independientes con raíces en las colonias británicas. Incluye: Australia, Nueva Zelanda, India, Jamaica, Kenia, Malta, Malasia.
+#### 4.7 The Commonwealth
+53 independent countries with roots in British colonies. Includes: Australia, New Zealand, India, Jamaica, Kenya, Malta, Malaysia.
 
-### 5. Aspectos metodológicos
+### 5. Methodological aspects
 
-**Alptekin:** cuestiona centrarse exclusivamente en la cultura anglófona. El Decreto 61/2022 incluye otras realidades europeas.
+**Alptekin:** questions focusing exclusively on Anglophone culture. Decreto 61/2022 includes other European realities.
 
-**Integración de las 4 destrezas con contenido cultural:**
-- **Listening:** diálogos cotidianos, programas de TV sobre festividades, historias
-- **Reading:** folletos, textos sobre celebraciones, graded readers, instrucciones (ej. pumpkin carving)
-- **Speaking:** role-plays, presentaciones (PowerPoint, Prezi, Powtoon), juegos (Voki)
-- **Writing:** folletos turísticos (Smore), invitaciones, emails
+**Integrating the 4 skills with cultural content:**
+- **Listening:** everyday dialogues, TV programmes about festivities, stories
+- **Reading:** brochures, texts about celebrations, graded readers, instructions (e.g. pumpkin carving)
+- **Speaking:** role-plays, presentations (PowerPoint, Prezi, Powtoon), games (Voki)
+- **Writing:** tourist brochures (Smore), invitations, emails
 
-## Para el examen
+## Exam preparation
 
-**P: ¿Qué incluye la competencia sociolingüística?**
-R: Marcadores sociales, convenciones de cortesía, expresiones populares, diferencias de registro, dialectos y acentos.
+**Q: What does sociolinguistic competence include?**
+A: Social markers, politeness conventions, popular expressions, register differences, dialects and accents.
 
-**P: ¿Por qué el inglés se habla en los 6 continentes? Cita 5 factores.**
-R: Imperio Británico, globalización, intercambio científico, viajes internacionales y cultura popular (EEUU/UK).
+**Q: Why is English spoken on all 6 continents? Name 5 factors.**
+A: British Empire, globalisation, scientific exchange, international travel and popular culture (USA/UK).
 
-**P: ¿Cuáles son los 4 países del UK y sus capitales?**
-R: Inglaterra (Londres), Escocia (Edimburgo), Gales (Cardiff), Irlanda del Norte (Belfast).
+**Q: What are the 4 countries of the UK and their capitals?**
+A: England (London), Scotland (Edinburgh), Wales (Cardiff), Northern Ireland (Belfast).
 
-**P: ¿Qué es la Commonwealth?**
-R: Asociación de 53 países independientes con raíces en las colonias británicas. Carlos III es Head of the Commonwealth.
+**Q: What is the Commonwealth?**
+A: An association of 53 independent countries with roots in British colonies. Charles III is Head of the Commonwealth.
 
-## Conecta con
+## Connects with
 
-- [[tema-4-lenguas-extranjeras-comunicacion-y-cultura]] — enseñanza de lengua y cultura, lingua franca
-- [[tema-1-la-lengua-como-comunicacion]] — competencia comunicativa como marco
+- [[tema-4-lenguas-extranjeras-comunicacion-y-cultura]] — language and culture teaching, lingua franca
+- [[tema-1-la-lengua-como-comunicacion]] — communicative competence as a framework

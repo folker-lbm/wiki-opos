@@ -1,5 +1,5 @@
 ---
-tags: [autor, adquisición, metodología]
+tags: [author, acquisition, methodology]
 sources: [TOPIC 1revisado.md, TOPIC 2revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
@@ -7,13 +7,13 @@ updated: 2026-04-09
 
 # Stephen Krashen
 
-Lingüista especializado en adquisición de segundas lenguas. Distinguió entre **aprender** una lengua (learning = precisión/accuracy) y **adquirirla** (acquisition = fluidez/fluency).
+Linguist specialising in second language acquisition. Distinguished between **learning** a language (learning = precision/accuracy) and **acquiring** it (acquisition = fluency).
 
 ## Affective Filter Hypothesis
 
-Las actividades comunicativas deben realizarse en un **ambiente relajado** para que el filtro afectivo sea bajo y se facilite la adquisición. Referenciado en el Tema 2 como condición para las actividades del CLT.
+Communicative activities should be carried out in a **relaxed atmosphere** so that the affective filter is low and acquisition is facilitated. Referenced in Topic 2 as a condition for CLT activities.
 
-## Aparece en
+## Appears in
 
-- [[tema-1-la-lengua-como-comunicacion]] — definición de lenguaje
-- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — filtro afectivo en actividades CLT
+- [[tema-1-la-lengua-como-comunicacion]] — definition of language
+- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — affective filter in CLT activities

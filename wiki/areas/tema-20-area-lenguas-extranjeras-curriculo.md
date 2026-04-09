@@ -1,94 +1,94 @@
 ---
-tags: [currículo, legislación, PEC, competencias, evaluación]
+tags: [curriculum, legislation, PEC, competences, assessment]
 sources: [TOPIC 20revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Tema 20 — El área de lenguas extranjeras en el currículo. Criterios a reflejar en el proyecto educativo de centro y en el proyecto curricular de centro.
+# Topic 20 — The foreign languages area in the curriculum. Criteria to be reflected in the school educational project and the school curricular project.
 
-**Legislación clave:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022, Decreto 64/2025
-**Conceptos clave:** [[niveles-concreción-curricular]], [[competencia-comunicativa]], [[UDL]]
+**Key legislation:** LOMLOE (LO 3/2020), RD 157/2022, Decreto 61/2022, Decreto 64/2025
+**Key concepts:** [[curriculum-specification-levels]], [[communicative-competence]], [[UDL]]
 
-## Síntesis
+## Summary
 
-1. El marco legal tiene 3 niveles: LOMLOE (estatal), RD 157/2022 (currículo básico) y Decreto 61/2022 (adaptación Madrid). Decreto 64/2025 regula las TIC.
-2. El área de LE tiene 5 objetivos: competencia comunicativa, actitudes positivas hacia lengua/cultura, destrezas cognitivas/sociales, alfabetización digital y autonomía del alumno.
-3. El currículo contribuye a las **8 competencias clave** (lingüística, plurilingüe, digital, aprender a aprender, social/cívica, iniciativa, conciencia cultural).
-4. La evaluación es **continua, formativa y competencial**: inicial, formativa (auto/co/hetero) y final. Rúbricas recomendadas.
-5. La integración en el **PEC (Proyecto Educativo de Centro):** filosofía, recursos/horarios y desarrollo profesional del profesorado.
-6. Tercer nivel de concreción: adaptación al aula, secuenciación, inclusión (UDL) y competencia digital.
+1. The legal framework has 3 levels: LOMLOE (national), RD 157/2022 (core curriculum) and Decreto 61/2022 (Madrid adaptation). Decreto 64/2025 regulates ICT.
+2. The FL area has 5 objectives: communicative competence, positive attitudes towards language/culture, cognitive/social skills, digital literacy and learner autonomy.
+3. The curriculum contributes to the **8 key competences** (linguistic, plurilingual, digital, learning to learn, social/civic, initiative, cultural awareness).
+4. Assessment is **continuous, formative and competence-based**: initial, formative (self/peer/teacher) and final. Rubrics recommended.
+5. Integration into the **PEC (School Educational Project):** philosophy, resources/timetables and teacher professional development.
+6. Third level of specification: adaptation to the classroom, sequencing, inclusion (UDL) and digital competence.
 
-## Desarrollo
+## Development
 
-### 2. Marco legal
+### 2. Legal framework
 
-**LOMLOE (LO 3/2020):** modelo competencial, inclusivo, centrado en el alumno. Las LE no son solo asignaturas sino áreas para desarrollar competencias comunicativas, interculturales y digitales.
+**LOMLOE (LO 3/2020):** competence-based, inclusive, learner-centred model. FLs are not just subjects but areas for developing communicative, intercultural and digital competences.
 
-**RD 157/2022:** currículo básico de Primaria. Objetivos, contenidos, competencias clave y criterios de evaluación para LE. Equilibrio de las 4 destrezas. Metodologías activas (TBL, proyectos, ELP).
+**RD 157/2022:** core Primary curriculum. Objectives, contents, key competences and assessment criteria for FL. Balance of the 4 skills. Active methodologies (TBL, projects, ELP).
 
-**Decreto 61/2022 (Madrid):** adapta el currículo al nivel regional. Horarios, recursos, inclusión. Competencia Plurilingüe y Conciencia Cultural como competencias clave.
+**Decreto 61/2022 (Madrid):** adapts the curriculum to the regional level. Timetables, resources, inclusion. Plurilingual Competence and Cultural Awareness as key competences.
 
-**Decreto 64/2025:** integración de TIC. No un fin sino un medio. Aulas virtuales, proyectos colaborativos online. Principios UDL para accesibilidad.
+**Decreto 64/2025:** ICT integration. Not an end but a means. Virtual classrooms, collaborative online projects. UDL principles for accessibility.
 
-### 3. El área de LE en el currículo
+### 3. The FL area in the curriculum
 
-**Objetivos:**
-- Desarrollar competencia comunicativa (comprensión y producción oral/escrita)
-- Actitudes positivas hacia el inglés y otras culturas
-- Destrezas cognitivas y sociales (memoria, resolución de problemas, colaboración)
-- Alfabetización digital (TIC como herramienta)
-- Autonomía del alumno (autoevaluación, estrategias)
+**Objectives:**
+- Develop communicative competence (oral/written comprehension and production)
+- Positive attitudes towards English and other cultures
+- Cognitive and social skills (memory, problem-solving, collaboration)
+- Digital literacy (ICT as a tool)
+- Learner autonomy (self-assessment, strategies)
 
-**8 competencias clave:**
-1. Lingüística
-2. Plurilingüe e intercultural
-3. Matemática, científica y tecnológica
+**8 key competences:**
+1. Linguistic
+2. Plurilingual and intercultural
+3. Mathematical, scientific and technological
 4. Digital
-5. Aprender a aprender
-6. Social y cívica
-7. Iniciativa y emprendimiento
-8. Conciencia y expresión cultural
+5. Learning to learn
+6. Social and civic
+7. Initiative and entrepreneurship
+8. Cultural awareness and expression
 
-**Competencias específicas del área:** comprensión/producción oral, comprensión/producción escrita, vocabulario/gramática, fonética/pronunciación, uso funcional del lenguaje, comprensión intercultural.
+**Area-specific competences:** oral comprehension/production, written comprehension/production, vocabulary/grammar, phonetics/pronunciation, functional language use, intercultural understanding.
 
-**Metodología:** aprendizaje activo centrado en el alumno, integración de 4 destrezas, TIC, scaffolding (Piaget/Vygotsky), ODS.
+**Methodology:** active learner-centred learning, integration of 4 skills, ICT, scaffolding (Piaget/Vygotsky), SDGs.
 
-**Evaluación:**
-- **Inicial:** conocimientos previos, perfil, necesidades
-- **Formativa:** autoevaluación, coevaluación, evaluación del profesor (observación, feedback)
-- **Final:** logro de resultados de aprendizaje y competencias
-- **Rúbricas** recomendadas para transparencia y objetividad
+**Assessment:**
+- **Initial:** prior knowledge, profile, needs
+- **Formative:** self-assessment, peer assessment, teacher assessment (observation, feedback)
+- **Final:** achievement of learning outcomes and competences
+- **Rubrics** recommended for transparency and objectivity
 
-### 4. Integración en el PEC
+### 4. Integration into the PEC
 
-1. **Filosofía del centro:** posicionar el área de LE, integración cross-curricular, ODS
-2. **Recursos y horarios:** horas semanales, profesorado especialista/generalista, materiales, aulas virtuales, actividades extraescolares (clubs de inglés, intercambios)
-3. **Desarrollo profesional:** formación continua en metodologías, TIC, inclusión, evaluación. Colaboración entre profesores, planificación conjunta, mentoring
+1. **School philosophy:** position the FL area, cross-curricular integration, SDGs
+2. **Resources and timetables:** weekly hours, specialist/generalist teachers, materials, virtual classrooms, extracurricular activities (English clubs, exchanges)
+3. **Professional development:** ongoing training in methodologies, ICT, inclusion, assessment. Teacher collaboration, joint planning, mentoring
 
-### 5. Concreción en el aula (3er nivel)
+### 5. Classroom specification (3rd level)
 
-- **Adaptar** directrices nacionales/regionales al contexto del aula
-- **Secuenciar** contenidos progresivamente (Piaget, Vygotsky ZPD)
-- **Inclusión y diferenciación:** UDL (múltiples formas de participación, representación y expresión). NEE, alumnos avanzados
-- **Competencia digital:** Decreto 64/2025. Aulas virtuales, apps educativas, proyectos multimedia
+- **Adapt** national/regional guidelines to the classroom context
+- **Sequence** contents progressively (Piaget, Vygotsky ZPD)
+- **Inclusion and differentiation:** UDL (multiple means of engagement, representation and expression). SEN, advanced learners
+- **Digital competence:** Decreto 64/2025. Virtual classrooms, educational apps, multimedia projects
 
-## Para el examen
+## For the exam
 
-**P: ¿Cuáles son los 3 niveles del marco legal para LE en Primaria?**
-R: LOMLOE (estatal), RD 157/2022 (currículo básico) y Decreto 61/2022 (adaptación Madrid). Más Decreto 64/2025 (TIC).
+**Q: What are the 3 levels of the legal framework for FL in Primary?**
+A: LOMLOE (national), RD 157/2022 (core curriculum) and Decreto 61/2022 (Madrid adaptation). Plus Decreto 64/2025 (ICT).
 
-**P: ¿Cuáles son los 3 tipos de evaluación en el área de LE?**
-R: Inicial (diagnóstica), formativa (auto/co/heteroevaluación, feedback continuo) y final (logro de competencias). Rúbricas recomendadas.
+**Q: What are the 3 types of assessment in the FL area?**
+A: Initial (diagnostic), formative (self/peer/teacher assessment, continuous feedback) and final (competence achievement). Rubrics recommended.
 
-**P: ¿Qué son los principios UDL?**
-R: Universal Design for Learning: múltiples formas de participación, representación y expresión. Garantizan accesibilidad e inclusión para todos los alumnos.
+**Q: What are UDL principles?**
+A: Universal Design for Learning: multiple means of engagement, representation and expression. They guarantee accessibility and inclusion for all learners.
 
-**P: ¿Qué 3 aspectos debe incluir la integración de LE en el PEC?**
-R: 1) Filosofía del centro (rol de LE). 2) Recursos y horarios. 3) Desarrollo profesional y colaboración docente.
+**Q: What 3 aspects should FL integration in the PEC include?**
+A: 1) School philosophy (role of FL). 2) Resources and timetables. 3) Professional development and teacher collaboration.
 
-## Conecta con
+## Connects with
 
-- [[tema-21-programacion-area-lenguas-extranjeras]] — programación, unidades didácticas, secuenciación
-- [[tema-14-metodos-y-tecnicas-competencia-comunicativa]] — principios metodológicos
-- [[tema-13-historia-didactica-lenguas-extranjeras]] — enfoques y métodos
+- [[tema-21-programacion-area-lenguas-extranjeras]] — programming, teaching units, sequencing
+- [[tema-14-metodos-y-tecnicas-competencia-comunicativa]] — methodological principles
+- [[tema-13-historia-didactica-lenguas-extranjeras]] — approaches and methods

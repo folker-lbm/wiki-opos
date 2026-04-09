@@ -1,37 +1,37 @@
 ---
-tags: [concepto, destrezas, skills, listening, speaking, reading, writing]
+tags: [concept, skills, listening, speaking, reading, writing]
 sources: [TOPIC 3revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
 ---
 
-# Destrezas lingüísticas (Language Skills)
+# Language Skills
 
-Las 4 destrezas fundamentales para usar una lengua.
+The 4 fundamental skills for using a language.
 
-## Clasificación
+## Classification
 
-| Destreza | Medio | Tipo |
-|----------|-------|------|
-| Listening | Auditivo (aural) | Receptiva |
-| Speaking | Auditivo (aural) | Productiva |
-| Reading | Visual | Receptiva |
-| Writing | Visual | Productiva |
+| Skill | Medium | Type |
+|-------|--------|------|
+| Listening | Aural | Receptive |
+| Speaking | Aural | Productive |
+| Reading | Visual | Receptive |
+| Writing | Visual | Productive |
 
-## Integración
+## Integration
 
-Las destrezas no se usan ni aprenden de forma aislada. La integración más común es **por tema**.
+Skills are neither used nor learnt in isolation. The most common integration is **by topic**.
 
-**Orden natural:** receptivas → productivas, orales → escritas.
+**Natural order:** receptive before productive, oral before written.
 
-**Beneficios:** continuidad, realismo, adecuación, variación/motivación, revisión de vocabulario y gramática, confianza.
+**Benefits:** continuity, realism, appropriacy, variation/motivation, vocabulary and grammar revision, confidence.
 
-## Esquema de actividades (Alburquerque)
+## Activity framework (Alburquerque)
 
-Tanto en listening como en reading: **pre- / while- / post-** activities.
+Both in listening and reading: **pre- / while- / post-** activities.
 
-En speaking: **warm up → practice/accuracy → production/communication**.
+In speaking: **warm up -> practice/accuracy -> production/communication**.
 
-## Aparece en
+## Appears in
 
 - [[tema-3-destrezas-linguisticas]]

@@ -1,5 +1,5 @@
 ---
-tags: [autor, metodología, enfoque-comunicativo, nocional-funcional]
+tags: [author, methodology, communicative-approach, notional-functional]
 sources: [TOPIC 2revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
@@ -7,13 +7,13 @@ updated: 2026-04-09
 
 # David Wilkins
 
-Lingüista. Propuso una definición comunicativa del lenguaje como base para un currículo comunicativo. El lenguaje no se organiza en torno a conceptos gramaticales tradicionales sino en dos sistemas de significado:
+Linguist. Proposed a communicative definition of language as the basis for a communicative curriculum. Language is not organised around traditional grammatical concepts but around two systems of meaning:
 
-- **Nociones (notions):** significados y conceptos que el alumno necesita comunicar
-- **Categorías (categories):** actos de habla como pedir, ofrecer, negar (funciones)
+- **Notions:** meanings and concepts that the learner needs to communicate
+- **Categories:** speech acts such as requesting, offering, refusing (functions)
 
-Su trabajo fue incorporado por el Consejo de Europa y desarrollado por [[Van Ek y Alexander]] en el Threshold Level.
+His work was incorporated by the Council of Europe and developed by [[Van Ek and Alexander]] in the Threshold Level.
 
-## Aparece en
+## Appears in
 
-- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — base del CLT
+- [[tema-2-comunicacion-en-clase-de-lengua-extranjera]] — basis of CLT

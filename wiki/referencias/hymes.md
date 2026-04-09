@@ -1,5 +1,5 @@
 ---
-tags: [autor, lingüística, sociolingüística]
+tags: [author, linguistics, sociolinguistics]
 sources: [TOPIC 1revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
@@ -7,15 +7,15 @@ updated: 2026-04-09
 
 # Dell Hymes
 
-Sociolingüista. Amplió el concepto de competencia de [[Chomsky]] añadiendo las **reglas de uso** → [[competencia-comunicativa]].
+Sociolinguist. Expanded [[Chomsky]]'s concept of competence by adding **rules of use** -> [[communicative-competence]].
 
-## 4 rasgos de la competencia comunicativa
+## 4 features of communicative competence
 
-1. **Potencial sistemático:** capacidad de crear lenguaje
-2. **Adecuación (appropriacy):** saber qué lenguaje usar en cada situación
-3. **Viabilidad (feasibility):** saber qué es posible en la lengua
-4. **Ocurrencia (occurrence):** saber con qué frecuencia se dice algo
+1. **Systematic potential:** the ability to create language
+2. **Appropriacy:** knowing what language to use in each situation
+3. **Feasibility:** knowing what is possible in the language
+4. **Occurrence:** knowing how often something is said
 
-## Aparece en
+## Appears in
 
-- [[tema-1-la-lengua-como-comunicacion]] — competencia comunicativa
+- [[tema-1-la-lengua-como-comunicacion]] — communicative competence

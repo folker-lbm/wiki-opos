@@ -1,5 +1,5 @@
 ---
-tags: [concepto, comunicación, inglés, internacional]
+tags: [concept, communication, english, international]
 sources: [TOPIC 4revisado.md]
 created: 2026-04-09
 updated: 2026-04-09
@@ -7,27 +7,27 @@ updated: 2026-04-09
 
 # Lingua franca
 
-Lengua utilizada para la comunicación entre grupos de personas que hablan diferentes lenguas maternas, para el comercio internacional o interacciones interculturales.
+A language used for communication between groups of people who speak different mother tongues, for international trade or intercultural interactions.
 
-## El inglés como lingua franca
+## English as a lingua franca
 
-4 condiciones:
-1. Hablado por más de 300 millones de nativos en los 5 continentes
-2. Gran dispersión geográfica
-3. Poder político-económico de UK (s. XVIII-XIX) y EEUU (s. XX)
-4. Uso extensivo en ciencia, música, arte y cultura
+4 conditions:
+1. Spoken by more than 300 million native speakers across 5 continents
+2. Wide geographical spread
+3. Political and economic power of the UK (18th-19th c.) and the USA (20th c.)
+4. Extensive use in science, music, art, and culture
 
-Lengua oficial de: aviación internacional, OTAN, ONU. La lengua extranjera más estudiada del mundo.
+Official language of: international aviation, NATO, UN. The most widely studied foreign language in the world.
 
-## Históricamente
+## Historically
 
-Antes del inglés, otras lenguas han sido lingua franca: griego, latín, francés.
+Before English, other languages served as lingua franca: Greek, Latin, French.
 
-## Alternativas
+## Alternatives
 
-- **Traducción/interpretación:** equivalencia exacta imposible
-- **Lengua artificial:** poco realista (Esperanto, de Zamenhof)
+- **Translation/interpreting:** exact equivalence is impossible
+- **Artificial language:** unrealistic (Esperanto, by Zamenhof)
 
-## Aparece en
+## Appears in
 
 - [[tema-4-lenguas-extranjeras-comunicacion-y-cultura]]
